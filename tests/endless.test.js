@@ -89,3 +89,12 @@ test('a full Day 002 dive plays through the daily API using bank categories 8-16
   }
   assert.ok(play.done); assert.ok(play.score > 0); assert.deepEqual(play.responses.map(x => x.n), [1, 2, 3, 4, 5, 6, 7]);
 });
+
+test('Day 003 exists with seven answerable questions', async () => {
+  const { call } = setup();
+  const tok = (await call('POST', '/api/admin/login', { password: 'pw' })).body.token;
+  const app = createApp({ store: { get db() { return require('../lib/state').blankState(); }, save() {}, touch() {}, flush() {}, audit() {} }, adminPassword: 'pw', sleep: async () => {} });
+  const r = await app.handle({ method: 'GET', headers: { authorization: 'Bearer ' + tok }, ip: 'q', json: async () => ({}) }, new URL('http://x/api/admin/day/preview?day=3'));
+  assert.equal(r.status || r.code || 200, 200);
+  assert.equal(r.body.questions.length, 7); assert.ok(r.body.questions.every(q => q.known >= 5), JSON.stringify(r.body.questions.map(q => [q.category, q.known])));
+});

@@ -57,7 +57,7 @@ npm test                            # engine unit tests
 
 ## Day 002 and the admin day tester
 
-`lib/day001.js` exports `DAY2` (pubs, places of worship, shops, food & drink, fitness, health, roads); it is registered in `DAYS` in `lib/core.js` and opens automatically on launch date + 1 (Europe/Dublin). A question has `n` (position in the day) and `q` (answer-bank category), so a day can use any bank category; Day 001 is unchanged.
+`lib/day001.js` exports `DAY2` (pubs, places of worship, shops, food & drink, fitness, health, roads) and `DAY3` (schools, pubs, parks, business parks, heritage, food, neighbourhoods); it is registered in `DAYS` in `lib/core.js` and opens automatically on launch date + 1 (Europe/Dublin). A question has `n` (position in the day) and `q` (answer-bank category), so a day can use any bank category; Day 001 is unchanged.
 
 In **/admin → DAY & STATS → TEST A DAY** you can load any day's questions (default Day 002), see how many answers and abbreviations each has, and type answers or abbreviations to see exactly how the live game would match and score them (exact / typo / abbreviation, ambiguity, tier). It writes nothing: no plays, submissions or stats.
 
