@@ -140,3 +140,22 @@ test('a stale midnight auto-close is repaired even when the launch date is uncha
   store.db.days[3] = { final: { total: {}, tiers: {} }, finalizedAt: 1, finalizedBy: 'admin' };    // an admin's manual close is respected
   assert.equal(applyLaunchDate(store.db, launch), null);
 });
+
+test('clarification: full official name wins over a lookalike, and tapping an option picks exactly that answer (live bug: stuck on "Too many clarifications")', async () => {
+  const { addDays, dateKey } = require('../lib/util');
+  const { store, call } = setup();
+  store.db.meta.launchDate = addDays(dateKey(Date.now()), -2);       // Day 003 today: Q1 is schools (bank q4)
+  store.db.answers.push({ id: 'a4-dupe', q: 4, canonical: 'Ccc', aliases: ['Castleknock Community College', 'Castleknock CC'], abbreviations: [], area: 'Castleknock', status: 'approved', prior: 0.01, sources: [] });
+  const s = (await call('POST', '/api/play/start', { nickname: 'C' }, 'c1')).body;
+  await call('POST', '/api/play/begin', { playId: s.play.id }, 'c1');
+  const full = (await call('POST', '/api/play/answer', { playId: s.play.id, answer: 'Castleknock Community College' }, 'c1')).body;
+  assert.equal(full.outcome, 'correct'); assert.equal(full.response.canonical, 'Castleknock Community College');
+
+  // still-ambiguous text (shared alias, neither is the official name) -> choose by id, and the same text is not re-asked
+  const E = require('../lib/engine');
+  const idx = E.buildIndex(store.db.answers, 4);
+  assert.equal(E.resolve(idx, 'Castleknock CC').kind, 'ambiguous');
+  const r = E.resolveChoice(idx, 'Castleknock CC', 'a4-dupe');
+  assert.equal(r.kind, 'match'); assert.equal(r.answer.id, 'a4-dupe');
+  assert.equal(E.resolveChoice(idx, 'Castleknock CC', 'a4-not-an-option').kind, 'ambiguous', 'cannot pick an answer that was not offered');
+});

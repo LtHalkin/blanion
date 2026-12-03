@@ -77,19 +77,20 @@
     if (text) return submit(); lose({ status: 'timeout' });
   }
 
-  async function submit(override) {
+  async function submit(override, choice) {
     if (submitting) return;
     const text = (override != null ? override : $('eAnswer').value).trim();
     if (!text) { $('eHint').textContent = 'Type an answer first.'; return; }
     submitting = true; $('eSubmit').disabled = true;
     let r;
-    try { r = await api('/api/endless/answer', { q: current.q, answer: text }); }
+    try { r = await api('/api/endless/answer', { q: current.q, answer: text, choice }); }
     catch (e) { $('eHint').textContent = e.message; submitting = false; $('eSubmit').disabled = false; return; }
     const timedOut = performance.now() > deadline + 1500;
     if (r.outcome === 'invalid') { $('eHint').textContent = r.message; submitting = false; $('eSubmit').disabled = false; return; }
     if (r.outcome === 'ambiguous') {
       $('eHint').textContent = r.message; const box = $('eClarify'); box.textContent = ''; box.classList.remove('hidden');
-      r.options.forEach(o => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o; b.onclick = () => { $('eAnswer').value = o; submit(o); }; box.appendChild(b); });
+      const typed = text, dupes = new Set((r.choices || []).map(c => c.name).filter((n, i, a) => a.indexOf(n) !== i));
+        (r.choices || r.options.map(o => ({ name: o }))).forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = dupes.has(c.name) && c.area ? `${c.name} (${c.area})` : c.name; b.onclick = () => { $('eAnswer').value = c.name; submit(typed, c.id); }; box.appendChild(b); });
       submitting = false; $('eSubmit').disabled = false; return;
     }
     if (timedOut) return lose({ status: 'timeout' });

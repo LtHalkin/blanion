@@ -141,18 +141,19 @@
     }, 1800);
   }
 
-  async function submit(textOverride) {
+  async function submit(textOverride, choice) {
     if (submitting) return;
     const text = (textOverride != null ? textOverride : $('answer').value).trim();
     if (!text) { $('hint').textContent = 'Type an answer first.'; return; }
     submitting = true; $('submitBtn').disabled = true;
     try {
-      const r = await api('/api/play/answer', { playId: play.id, answer: text });
+      const r = await api('/api/play/answer', { playId: play.id, answer: text, choice });
       if (r.outcome === 'invalid') { $('hint').textContent = r.message; submitting = false; $('submitBtn').disabled = false; return; }
       if (r.outcome === 'ambiguous') {
         $('hint').textContent = r.message;
         const box = $('clarify'); box.textContent = ''; box.classList.remove('hidden');
-        r.options.forEach(o => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o; b.onclick = () => { $('answer').value = o; submit(o); }; box.appendChild(b); });
+        const typed = text, dupes = new Set((r.choices || []).map(c => c.name).filter((n, i, a) => a.indexOf(n) !== i));
+        (r.choices || r.options.map(o => ({ name: o }))).forEach(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = dupes.has(c.name) && c.area ? `${c.name} (${c.area})` : c.name; b.onclick = () => { $('answer').value = c.name; submit(typed, c.id); }; box.appendChild(b); });
         submitting = false; $('submitBtn').disabled = false; return;
       }
       cancelAnimationFrame(timerRaf);
