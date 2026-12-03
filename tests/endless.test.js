@@ -98,3 +98,45 @@ test('Day 003 exists with seven answerable questions', async () => {
   assert.equal(r.status || r.code || 200, 200);
   assert.equal(r.body.questions.length, 7); assert.ok(r.body.questions.every(q => q.known >= 5), JSON.stringify(r.body.questions.map(q => [q.category, q.known])));
 });
+
+test('moving the launch date reopens a day that was closed under the old date (live bug: Day 003 showed "closed")', async () => {
+  const { applyLaunchDate } = require('../lib/state');
+  const { addDays, dateKey } = require('../lib/util');
+  const { store, call } = setup();
+  const today = dateKey(Date.now());
+  store.db.meta.launchDate = addDays(today, -14);                    // old launch: Day 003 was 12 days ago...
+  await call('GET', '/api/config');                                  // ...so this finalises days 1-3
+  assert.ok(store.db.days[3] && store.db.days[3].final, 'day 3 finalised under the old date');
+  const moved = applyLaunchDate(store.db, addDays(today, -2));        // new launch: Day 003 is today
+  assert.ok(moved.reopened.includes(3)); assert.ok(!moved.reopened.includes(1), 'day 1 (in the past) stays final');
+  const t = (await call('GET', '/api/config')).body.today;
+  assert.equal(t.day, 3); assert.equal(t.status, 'open'); assert.equal(t.open, true);
+  assert.equal(applyLaunchDate(store.db, addDays(today, -2)), null, 'same date again is a no-op');
+});
+
+test('finalising a bank-category day (Day 002) records totals for the categories actually asked', async () => {
+  const { store, call } = setup();
+  const { addDays, dateKey } = require('../lib/util');
+  store.db.meta.launchDate = addDays(dateKey(Date.now()), -1);
+  const s = (await call('POST', '/api/play/start', { nickname: 'F' }, 'f1')).body;
+  await call('POST', '/api/play/begin', { playId: s.play.id }, 'f1');
+  await call('POST', '/api/play/answer', { playId: s.play.id, answer: 'The Twelfth Lock' }, 'f1');
+  store.db.meta.launchDate = addDays(dateKey(Date.now()), -3);     // day 2 is now in the past -> auto-finalises
+  await call('GET', '/api/config');
+  assert.ok(store.db.days[2].final); assert.equal(store.db.days[2].final.total[8], 1, 'pubs (bank q8) counted');
+});
+
+test('a stale midnight auto-close is repaired even when the launch date is unchanged (live store already had the new date)', async () => {
+  const { applyLaunchDate } = require('../lib/state');
+  const { addDays, dateKey } = require('../lib/util');
+  const { store, call } = setup();
+  const launch = addDays(dateKey(Date.now()), -2);
+  store.db.meta.launchDate = launch;
+  store.db.days[3] = { final: { total: {}, tiers: {} }, finalizedAt: 1, finalizedBy: 'system' };   // left over from the old mapping
+  store.db.days[2] = { final: { total: {}, tiers: {} }, finalizedAt: 1, finalizedBy: 'system' };   // genuinely over: stays
+  const fixed = applyLaunchDate(store.db, launch);
+  assert.deepEqual(fixed.reopened, [3]);
+  assert.equal((await call('GET', '/api/config')).body.today.status, 'open');
+  store.db.days[3] = { final: { total: {}, tiers: {} }, finalizedAt: 1, finalizedBy: 'admin' };    // an admin's manual close is respected
+  assert.equal(applyLaunchDate(store.db, launch), null);
+});

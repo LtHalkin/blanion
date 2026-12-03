@@ -3,7 +3,7 @@
  * Durable Object store: keeps the whole game state in memory (single writer => consistent counts and scoring)
  * and persists it to Durable Object storage as one key per record, writing only what changed.
  */
-const { blankState, appendAudit, verifyChain, syncSeeds } = require('../lib/state');
+const { blankState, appendAudit, verifyChain, syncSeeds, applyLaunchDate } = require('../lib/state');
 const { uid } = require('../lib/util');
 
 const pad = n => String(n).padStart(8, '0');
@@ -39,9 +39,10 @@ function createDoStore(storage, env) {
     db.submissions.sort((a, b) => a.at - b.at);
     db.audit.sort((a, b) => a.seq - b.seq);
     db.answers.sort((a, b) => (a.id < b.id ? -1 : 1));
-    if (env.LAUNCH_DATE) db.meta.launchDate = env.LAUNCH_DATE;
     db.submissions.forEach(s => subIndex.set(s.id, s));
-    auditDone = db.audit.length; subsDone = db.submissions.length;
+    auditDone = db.audit.length; subsDone = db.submissions.length;   // records loaded so far are already in storage
+    const moved = applyLaunchDate(db, env.LAUNCH_DATE);               // also repairs stale midnight closes; persisted below
+    if (moved) { appendAudit(db, 'system', 'launchDate.change', 'meta', moved); await persist(); }
     const sync = syncSeeds(db);
     if (sync) { appendAudit(db, 'system', 'seed.sync', 'answers', sync); touched.full = true; await persist(); }
   }
