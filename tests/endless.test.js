@@ -13,9 +13,9 @@ function setup() {
   return { store, call };
 }
 
-test('endless info lists all 16 categories with live bank sizes', async () => {
+test('endless info lists all 23 categories (16 + the seven Day 004 ones) with live bank sizes', async () => {
   const { call } = setup(); const r = (await call('GET', '/api/endless/info')).body;
-  assert.equal(r.questions.length, 16); assert.ok(r.questions.every(q => q.known >= 3)); assert.equal(r.startLives, 3); assert.equal(r.tiers.length, 6);
+  assert.equal(r.questions.length, 23); assert.ok(r.questions.every(q => q.known >= 3)); assert.equal(r.startLives, 3); assert.equal(r.tiers.length, 6);
 });
 
 test('answers resolve exactly like the daily game, with a rarity tier and points', async () => {
@@ -29,7 +29,7 @@ test('answers resolve exactly like the daily game, with a rarity tier and points
   assert.equal((await call('POST', '/api/endless/answer', { q: 4, answer: 'Pizza Palace' })).body.outcome, 'unknown');
   assert.equal((await call('POST', '/api/endless/answer', { q: 6, answer: 'Dublin' })).body.outcome, 'wrong');
   assert.equal((await call('POST', '/api/endless/answer', { q: 6, answer: '' })).body.outcome, 'invalid');
-  assert.equal((await call('POST', '/api/endless/answer', { q: 17, answer: 'x' })).code, 400);
+  assert.equal((await call('POST', '/api/endless/answer', { q: 99, answer: 'x' })).code, 400);
 });
 
 test('tiers come from the latest finalised day when one exists', async () => {
@@ -158,4 +158,47 @@ test('clarification: full official name wins over a lookalike, and tapping an op
   const r = E.resolveChoice(idx, 'Castleknock CC', 'a4-dupe');
   assert.equal(r.kind, 'match'); assert.equal(r.answer.id, 'a4-dupe');
   assert.equal(E.resolveChoice(idx, 'Castleknock CC', 'a4-not-an-option').kind, 'ambiguous', 'cannot pick an answer that was not offered');
+});
+
+test('Day 004: seven brand-new categories, each with a real answer list, abbreviations and no ambiguous names', async () => {
+  const D = require('../lib/day001'), E = require('../lib/engine');
+  const { addDays, dateKey } = require('../lib/util');
+  const { store, call } = setup();
+  assert.deepEqual(D.DAY4.map(x => x.q), [21, 17, 18, 19, 20, 22, 23]);
+  assert.ok(D.DAY4.every(x => !D.DAY2.concat(D.DAY3).some(y => y.q === x.q)), 'none of these categories has been asked before');
+  const accepted = store.db.answers.filter(a => E.accepted(a));
+  for (const { q } of D.DAY4) {
+    const list = accepted.filter(a => a.q === q);
+    assert.ok(list.length >= 11, `q${q} has ${list.length} answers`);
+    const idx = E.buildIndex(accepted, q);
+    for (const a of list) {
+      assert.ok(a.source && /^https:\/\//.test(a.source), `${a.canonical} has a source`);
+      for (const nm of [a.canonical, ...(a.aliases || []), ...(a.abbreviations || [])]) {
+        const r = E.resolve(idx, nm);
+        assert.equal(r.kind, 'match', `q${q} "${nm}" -> ${r.kind}`); assert.equal(r.answer.id, a.id, `q${q} "${nm}" resolves to ${a.canonical}`);
+      }
+    }
+  }
+  const expect = { 21: { BOI: 'Bank of Ireland', PTSB: 'Permanent TSB', 'Allied Irish Bank': 'AIB', 'credit union': 'Community Credit Union' },
+    17: { 'grafton barber': 'The Grafton Barber', 'peter marks': 'Peter Mark' }, 18: { Draiocht: 'Draíocht', UCI: 'Odeon Blanchardstown', 'Blanch Library': 'Blanchardstown Library' },
+    19: { Topaz: 'Circle K', 'Apple Green': 'Applegreen', 'Bradys': "Brady's" }, 20: { Giraffe: 'Giraffe Childcare', 'Treehouse': 'Tree House Creche' },
+    22: { 'Luttrellstown Golf Club': 'Luttrellstown Castle Golf Club', CGC: 'Castleknock Golf Club', Elmgreen: 'Elm Green Golf Club' },
+    23: { 'Twelfth Lock': '12th Lock', 'Lock 11': '11th Lock', 'Keenan Bridge': 'Kennan Bridge', Westlink: 'West-Link Bridge', 'Dr. Troy Bridge': 'Dr Troy Bridge' } };
+  for (const [q, m] of Object.entries(expect)) {
+    const idx = E.buildIndex(accepted, Number(q));
+    for (const [typed, canon] of Object.entries(m)) { const r = E.resolve(idx, typed); assert.equal(r.kind === 'match' && r.answer.canonical, canon, `q${q} "${typed}"`); }
+  }
+  // play it: Day 004 is today when the launch date is 3 days ago
+  store.db.meta.launchDate = addDays(dateKey(Date.now()), -3);
+  const cfg = (await call('GET', '/api/config')).body.today; assert.equal(cfg.day, 4); assert.equal(cfg.status, 'open');
+  const s = (await call('POST', '/api/play/start', { nickname: 'D4' }, 'd4')).body;
+  const answers = ['BOI', 'Peter Mark', 'Draiocht', 'Circle K', 'Giraffe', 'Millennium Park Playground', '12th Lock'];
+  let last;
+  for (const a of answers) {
+    await call('POST', '/api/play/begin', { playId: s.play.id }, 'd4');
+    last = (await call('POST', '/api/play/answer', { playId: s.play.id, answer: a }, 'd4')).body;
+    assert.equal(last.outcome, 'correct', `${a}: ${JSON.stringify(last).slice(0, 200)}`);
+    if (!last.play.done) await call('POST', '/api/play/next', { playId: s.play.id }, 'd4');
+  }
+  assert.equal(last.play.done, true);
 });

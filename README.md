@@ -63,6 +63,19 @@ In **/admin → DAY & STATS → TEST A DAY** you can load any day's questions (d
 
 Growing the bank: `NODE_USE_ENV_PROXY=1 node scripts/harvest.js` does a polite (1 req/s) Nominatim grid harvest into `scripts/osm-raw/nominatim-extra.json` (resumable); then `node scripts/build-bank.js` rebuilds `lib/bank.json`.
 
+## Day 004: seven new categories
+
+Day 004 (`DAY4` in `lib/day001.js`) asks seven categories never used before, which also join Endless Dive:
+money & post (q21), hair & beauty (q17), community & culture (q18), motoring (q19), childcare (q20), play & golf (q22),
+and bridges & locks (q23). The 128 answers live in `scripts/bank-day4.js` and are built into `lib/bank.json` by `node scripts/build-bank.js`.
+Every answer is pinned to a source: an OpenStreetMap element (harvested with `DAY4=1 node scripts/harvest.js 4 3`, or a single Nominatim
+lookup for bridges and locks), Fingal County Council open data (community centres 2025, play areas, libraries; play-area coordinates
+converted from ITM), or a public listing (An Post branch list, Golden Pages, Fresha) placed at the area centroid. Chains are a single
+answer (one "Circle K", with branch names and the old "Topaz" brand as aliases). Abbreviations come from `lib/abbrev.js` (new
+suffixes: CU, PO, FRC, P&P, ELC...) plus hand-written ones (BOI, PTSB, CK, CGC, MFCYSH); bare place names, dangling "X &" fragments
+and lone generic words are filtered out. A test checks that every name, alias and abbreviation of every Day 004 answer resolves to
+exactly that answer.
+
 ## BLANION Racer (`/racer`)
 
 A low-poly 3D time-trial racer in the spirit of PolyTrack (original code and art, nothing copied). **Art direction:** clean flat-shaded low-poly only, no photo textures, one soft sun with a subtle shadow that follows the car, a coordinated palette per circuit, and its own menu/HUD identity (aubergine, cream, tangerine, mint and coral, Chakra Petch type).

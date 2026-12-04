@@ -198,6 +198,7 @@ for (const [q, canon, osm, o] of ENRICH) {
   enrich[seed.id] = { lat: +e.lat.toFixed(5), lng: +e.lon.toFixed(5), source: osmUrl(e), osm: `${e.osm_type}/${e.osm_id}`, ...(o.area ? { area: o.area } : {}), ...('flag' in o ? { flag: o.flag } : {}), ...(o.aliases ? { aliases: o.aliases } : {}) };
 }
 
+const SEED_ABBR_EXTRA = {};
 // --- extra categories (Endless Dive): pubs, worship, hotels, shops, food, fitness, health, business parks, roads
 const allowedAreas = [...D.COVERAGE.core, ...D.COVERAGE.extended, ...newAnswers.map(a => a.area)];
 const extraBuilt = ExtraBank.build(allowedAreas);
@@ -205,7 +206,15 @@ const extraAnswers = extraBuilt.answers.map(a => ({
   id: `b${a.q}-${hash(norm(a.canonical))}`, q: a.q, canonical: a.canonical, aliases: [...a.aliases], area: a.area, areaBasis: 'osm-label', category: QCAT[a.q],
   location: `${a.area}, Dublin 15`, lat: a.lat, lng: a.lng, source: a.source, sources: [a.source], osm: a.osm, flag: null, note: null, prior: a.prior,
 }));
-const bankAnswers = newAnswers.concat(extraAnswers);
+// --- Day 004 categories (q17-q23): curated list pinned to OSM / Fingal open data / public listings (scripts/bank-day4.js)
+const knownAreas = Object.fromEntries(newAnswers.map(a => [a.area, [a.lat, a.lng]]));
+const day4Built = require('./bank-day4').build(knownAreas);
+const day4Answers = day4Built.map(a => ({
+  id: `b${a.q}-${hash(norm(a.canonical))}`, q: a.q, canonical: a.canonical, aliases: [...a.aliases], area: a.area, areaBasis: a.basis, category: QCAT[a.q],
+  location: `${a.area}, Dublin 15`, lat: a.lat, lng: a.lng, source: a.source, sources: [a.source], ...(a.osm ? { osm: a.osm } : {}), flag: a.flag, note: null, prior: a.prior,
+}));
+Object.assign(SEED_ABBR_EXTRA, Object.fromEntries(day4Built.filter(a => a.abbr.length).map(a => [a.canonical, a.abbr])));
+const bankAnswers = newAnswers.concat(extraAnswers, day4Answers);
 
 // Manual abbreviations / nicknames for the hand-curated seed answers (people really say these)
 const SEED_ABBR = {
@@ -224,7 +233,7 @@ const SEED_ABBR = {
   'Coolmine Station': ['Coolmine Stn', 'Coolmine Railway'], 'Castleknock Station': ['Castleknock Stn'], 'Clonsilla Station': ['Clonsilla Stn'], 'Hansfield Station': ['Hansfield Stn'],
 };
 const seedAnswers = seeds.map(sd => ({ key: sd.id, q: sd.q, canonical: sd.canonical, aliases: [...sd.aliases, ...((enrich[sd.id] && enrich[sd.id].aliases) || [])], abbreviations: [...(SEED_ABBR[sd.canonical] || []), ...abbreviationsFor(sd.canonical)] }));
-const bankItems = bankAnswers.map(a => ({ key: a.id, q: a.q, canonical: a.canonical, aliases: a.aliases, abbreviations: [...(SEED_ABBR[a.canonical] || []), ...abbreviationsFor(a.canonical)] }));
+const bankItems = bankAnswers.map(a => ({ key: a.id, q: a.q, canonical: a.canonical, aliases: a.aliases, abbreviations: [...(SEED_ABBR[a.canonical] || []), ...(a.q >= 17 && SEED_ABBR_EXTRA[a.canonical] || []), ...abbreviationsFor(a.canonical)] }));
 
 // Alias hygiene: within a question an alias may not equal another answer's canonical name or another's alias.
 const owners = {};   // q -> Map(norm -> Set(answerKey))
@@ -235,7 +244,7 @@ bankAnswers.forEach(a => [a.canonical, ...a.aliases].forEach(n => claim(a.q, n, 
 let dropped = 0;
 const clean = (q, id, canonical, aliases) => aliases.filter(n => {
   const k = norm(n); if (k === norm(canonical)) return false;
-  const owner = owners[q].get(k); if (owner.size > 1) { dropped++; return false; } return true;
+  const owner = owners[q].get(k); if (owner.size > 1) { dropped++; if (process.env.DEBUG_ALIASES) console.log('drop alias', q, canonical, '<-', n); return false; } return true;
 }).filter((n, i, arr) => arr.findIndex(x => norm(x) === norm(n)) === i);
 bankAnswers.forEach(a => { a.aliases = clean(a.q, a.id, a.canonical, a.aliases); });
 Object.entries(enrich).forEach(([id, e]) => { if (e.aliases) { const s = seeds.find(x => x.id === id); e.aliases = clean(s.q, id, s.canonical, e.aliases); } });
@@ -244,6 +253,14 @@ Object.entries(enrich).forEach(([id, e]) => { if (e.aliases) { const s = seeds.f
 const sync = it => { /* aliases may have been cleaned above; keep the item view consistent */ };
 bankItems.forEach(it => { const a = bankAnswers.find(x => x.id === it.key); it.aliases = a.aliases; });
 seedAnswers.forEach(it => { const e = enrich[it.key]; it.aliases = [...seeds.find(x => x.id === it.key).aliases, ...((e && e.aliases) || [])]; });
+// New-category hygiene (Day 004 categories, and post offices which gained the "PO" suffix): an abbreviation must not be a bare
+// place name ("Hartstown" is not a community centre), a dangling "X &" fragment, or a lone generic word ("Community").
+const PLACE_NAMES = new Set([...D.COVERAGE.core, ...D.COVERAGE.extended, ...Object.keys(D.CENTROIDS), ...newAnswers.map(a => a.area), 'Blanchardstown Centre', 'Blanchardstown Ctr', 'Mountview', 'Fortlawn', 'Littlepace', 'Castlecourt'].map(norm));
+const LONE = new Set(['community', 'family', 'youth', 'centre', 'park', 'playground', 'library', 'post', 'credit', 'bank', 'golf', 'creche', 'montessori']);
+for (const it of bankItems) {
+  if (!(it.q >= 17 || / post office$/i.test(it.canonical))) continue;
+  it.abbreviations = it.abbreviations.filter(x => !PLACE_NAMES.has(norm(x)) && !/(&|\band)\s*$/i.test(x) && !LONE.has(norm(x)));
+}
 resolveCollisions(seedAnswers.concat(bankItems));
 let abbrCount = 0;
 for (const it of bankItems) { const a = bankAnswers.find(x => x.id === it.key); a.abbreviations = it.abbreviations; abbrCount += it.abbreviations.length; }
@@ -258,7 +275,7 @@ for (const a of bankAnswers) if (a.lat < D.COVERAGE.bbox.minLat || a.lat > D.COV
 
 const bank = {
   version: 3, generatedAt: GENERATED,
-  attribution: 'Coordinates and names \u00A9 OpenStreetMap contributors, ODbL 1.0 \u2014 https://www.openstreetmap.org/copyright',
+  attribution: 'Coordinates and names \u00A9 OpenStreetMap contributors, ODbL 1.0 \u2014 https://www.openstreetmap.org/copyright; Fingal County Council open data (CC BY 4.0)',
   areas, answers: bankAnswers, enrich,
 };
 fs.writeFileSync(path.join(__dirname, '..', 'lib', 'bank.json'), JSON.stringify(bank, null, 1) + '\n');

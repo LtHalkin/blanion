@@ -1,7 +1,7 @@
 {
  "version": 3,
  "generatedAt": "2026-11-19",
- "attribution": "Coordinates and names © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+ "attribution": "Coordinates and names © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright; Fingal County Council open data (CC BY 4.0)",
  "areas": {
   "Hollywoodrath": [
    53.42424,
@@ -3046,6 +3046,7 @@
    "note": null,
    "prior": 0.008,
    "abbreviations": [
+    "Castleknock PO",
     "CPO"
    ]
   },
@@ -3069,6 +3070,7 @@
    "note": null,
    "prior": 0.008,
    "abbreviations": [
+    "Blanchardstown PO",
     "BPO"
    ]
   },
@@ -3091,7 +3093,9 @@
    "flag": null,
    "note": null,
    "prior": 0.008,
-   "abbreviations": []
+   "abbreviations": [
+    "Mountview PO"
+   ]
   },
   {
    "id": "b11-14uyxjl",
@@ -3112,7 +3116,9 @@
    "flag": null,
    "note": null,
    "prior": 0.008,
-   "abbreviations": []
+   "abbreviations": [
+    "Mulhuddart PO"
+   ]
   },
   {
    "id": "b11-135szte",
@@ -3134,8 +3140,10 @@
    "note": null,
    "prior": 0.008,
    "abbreviations": [
+    "Blanchardstown Centre PO",
+    "BCPO",
     "Blanchardstown Ctr Post Office",
-    "BCPO"
+    "Blanchardstown Ctr PO"
    ]
   },
   {
@@ -9769,6 +9777,3327 @@
    "flag": null,
    "note": null,
    "prior": 0.008,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-sylzps",
+   "q": 17,
+   "canonical": "Peter Mark",
+   "aliases": [
+    "Peter Mark Blanchardstown",
+    "Peter Mark Hairdressers",
+    "Peter Marks",
+    "Peter Mark Hair"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3921,
+   "lng": -6.377,
+   "source": "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/ie-dublin/blanchardstown",
+   "sources": [
+    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/ie-dublin/blanchardstown"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-medzac",
+   "q": 17,
+   "canonical": "The Grafton Barber",
+   "aliases": [
+    "Grafton Barbers",
+    "Grafton Barber Blanchardstown",
+    "Grafton Barber Castleknock"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.38763,
+   "lng": -6.44083,
+   "source": "https://www.openstreetmap.org/node/12843981578",
+   "sources": [
+    "https://www.openstreetmap.org/node/12843981578"
+   ],
+   "osm": "node/12843981578",
+   "flag": null,
+   "note": null,
+   "prior": 0.1,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-lq77eo",
+   "q": 17,
+   "canonical": "West End Barbers",
+   "aliases": [
+    "Westend Barbers",
+    "West End Barber",
+    "Westend Barber"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38899,
+   "lng": -6.38919,
+   "source": "https://www.openstreetmap.org/node/6409967071",
+   "sources": [
+    "https://www.openstreetmap.org/node/6409967071"
+   ],
+   "osm": "node/6409967071",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "WEB"
+   ]
+  },
+  {
+   "id": "b17-1n44m8q",
+   "q": 17,
+   "canonical": "Sam's Barbers",
+   "aliases": [
+    "Sam's Barber",
+    "Sam's Barbers Castleknock"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.386,
+   "lng": -6.37485,
+   "source": "https://www.openstreetmap.org/node/4743314673",
+   "sources": [
+    "https://www.openstreetmap.org/node/4743314673"
+   ],
+   "osm": "node/4743314673",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-4at5pa",
+   "q": 17,
+   "canonical": "Joe's Barber Shop",
+   "aliases": [
+    "Joe's Barbers",
+    "Joe's Barber"
+   ],
+   "area": "Porterstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Porterstown, Dublin 15",
+   "lat": 53.38265,
+   "lng": -6.40742,
+   "source": "https://www.openstreetmap.org/node/5381672473",
+   "sources": [
+    "https://www.openstreetmap.org/node/5381672473"
+   ],
+   "osm": "node/5381672473",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "JBS"
+   ]
+  },
+  {
+   "id": "b17-2ksxf",
+   "q": 17,
+   "canonical": "The Gym Barbers",
+   "aliases": [
+    "The Gym Barbers Blanchardstown",
+    "Gym Barber"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3921,
+   "lng": -6.377,
+   "source": "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/ie-dublin/blanchardstown",
+   "sources": [
+    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/ie-dublin/blanchardstown"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-p2vvrz",
+   "q": 17,
+   "canonical": "Dawson Barber",
+   "aliases": [
+    "Dawson Barbers",
+    "Dawsons Barbers"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39346,
+   "lng": -6.39089,
+   "source": "https://www.openstreetmap.org/node/9860274398",
+   "sources": [
+    "https://www.openstreetmap.org/node/9860274398"
+   ],
+   "osm": "node/9860274398",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-u5u1yl",
+   "q": 17,
+   "canonical": "Emerald Barber",
+   "aliases": [
+    "Emerald Barbers"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.42097,
+   "lng": -6.38215,
+   "source": "https://www.openstreetmap.org/node/14005381840",
+   "sources": [
+    "https://www.openstreetmap.org/node/14005381840"
+   ],
+   "osm": "node/14005381840",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-1qv8ufu",
+   "q": 17,
+   "canonical": "Academy Barbers",
+   "aliases": [
+    "Academy Barber"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.3962,
+   "lng": -6.43994,
+   "source": "https://www.openstreetmap.org/node/6344025099",
+   "sources": [
+    "https://www.openstreetmap.org/node/6344025099"
+   ],
+   "osm": "node/6344025099",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-2rl0m0",
+   "q": 17,
+   "canonical": "Scissor Sisters",
+   "aliases": [
+    "Scissor Sisters Hair",
+    "Scissor Sisters Salon"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40252,
+   "lng": -6.39757,
+   "source": "https://www.openstreetmap.org/node/3233585907",
+   "sources": [
+    "https://www.openstreetmap.org/node/3233585907"
+   ],
+   "osm": "node/3233585907",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-6sfigw",
+   "q": 17,
+   "canonical": "Cuts, Coffee & Product",
+   "aliases": [
+    "Cuts Coffee Product",
+    "Cuts and Coffee"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37345,
+   "lng": -6.36179,
+   "source": "https://www.openstreetmap.org/node/9927412443",
+   "sources": [
+    "https://www.openstreetmap.org/node/9927412443"
+   ],
+   "osm": "node/9927412443",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "CCP"
+   ]
+  },
+  {
+   "id": "b17-1y9c3j5",
+   "q": 17,
+   "canonical": "We Hairdressing & Beauty",
+   "aliases": [
+    "We Hairdressing",
+    "We Hair & Beauty"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.386,
+   "lng": -6.37481,
+   "source": "https://www.openstreetmap.org/node/4743314675",
+   "sources": [
+    "https://www.openstreetmap.org/node/4743314675"
+   ],
+   "osm": "node/4743314675",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "WHB"
+   ]
+  },
+  {
+   "id": "b17-1yau7z7",
+   "q": 17,
+   "canonical": "Easilocks",
+   "aliases": [
+    "Easi Locks",
+    "Easylocks",
+    "Easy Locks"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39357,
+   "lng": -6.3909,
+   "source": "https://www.openstreetmap.org/node/10562228652",
+   "sources": [
+    "https://www.openstreetmap.org/node/10562228652"
+   ],
+   "osm": "node/10562228652",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-19g4h74",
+   "q": 17,
+   "canonical": "Thomas Kendall Hair",
+   "aliases": [
+    "Thomas Kendall",
+    "Thomas Kendall Hairdressing",
+    "Thomas Kendall Salon"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37267,
+   "lng": -6.36117,
+   "source": "https://www.openstreetmap.org/node/9927412441",
+   "sources": [
+    "https://www.openstreetmap.org/node/9927412441"
+   ],
+   "osm": "node/9927412441",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "TKH"
+   ]
+  },
+  {
+   "id": "b17-x4dq38",
+   "q": 17,
+   "canonical": "De Vogue",
+   "aliases": [
+    "Devogue",
+    "De Vogue Hair",
+    "De Vogue Salon"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37473,
+   "lng": -6.36291,
+   "source": "https://www.openstreetmap.org/node/6171513867",
+   "sources": [
+    "https://www.openstreetmap.org/node/6171513867"
+   ],
+   "osm": "node/6171513867",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b17-53hufj",
+   "q": 17,
+   "canonical": "Anne's Design in Hair",
+   "aliases": [
+    "Anne's Design",
+    "Design in Hair"
+   ],
+   "area": "Porterstown",
+   "areaBasis": "osm",
+   "category": "Hair & Beauty",
+   "location": "Porterstown, Dublin 15",
+   "lat": 53.38267,
+   "lng": -6.40734,
+   "source": "https://www.openstreetmap.org/node/5381672644",
+   "sources": [
+    "https://www.openstreetmap.org/node/5381672644"
+   ],
+   "osm": "node/5381672644",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "ADH"
+   ]
+  },
+  {
+   "id": "b18-12hxt3o",
+   "q": 18,
+   "canonical": "Blanchardstown Library",
+   "aliases": [
+    "Blanchardstown Public Library",
+    "Blanch Library",
+    "Fingal Libraries Blanchardstown",
+    "Blanchardstown Civic Centre Library",
+    "Civic Centre Library",
+    "Fingal Library Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39076,
+   "lng": -6.39113,
+   "source": "https://data.fingal.ie/datasets/4622511a2b1946cea59afd4a8427f03f_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/4622511a2b1946cea59afd4a8427f03f_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.25,
+   "abbreviations": [
+    "Blanchardstown Lib"
+   ]
+  },
+  {
+   "id": "b18-3mwxqz",
+   "q": 18,
+   "canonical": "TU Dublin Blanchardstown Library",
+   "aliases": [
+    "TU Dublin Library",
+    "TUD Blanchardstown Library",
+    "ITB Library",
+    "IT Blanchardstown Library",
+    "Institute of Technology Blanchardstown Library"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Community & Culture",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.40473,
+   "lng": -6.37808,
+   "source": "https://www.openstreetmap.org/node/948241448",
+   "sources": [
+    "https://www.openstreetmap.org/node/948241448"
+   ],
+   "osm": "node/948241448",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "TU Dublin Blanchardstown Lib",
+    "TU Dublin Blanchardstown",
+    "TDBL",
+    "TDB",
+    "TDB Lib"
+   ]
+  },
+  {
+   "id": "b18-1wh1rkj",
+   "q": 18,
+   "canonical": "Draíocht",
+   "aliases": [
+    "Draoicht",
+    "Draíocht Arts Centre",
+    "Draíocht Theatre",
+    "Draíocht Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Community & Culture",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.391,
+   "lng": -6.39183,
+   "source": "https://www.openstreetmap.org/way/4482177",
+   "sources": [
+    "https://www.openstreetmap.org/way/4482177"
+   ],
+   "osm": "way/4482177",
+   "flag": null,
+   "note": null,
+   "prior": 0.15,
+   "abbreviations": []
+  },
+  {
+   "id": "b18-b88yl0",
+   "q": 18,
+   "canonical": "Odeon Blanchardstown",
+   "aliases": [
+    "Odeon",
+    "Odeon Cinema",
+    "Odeon Cinema Blanchardstown",
+    "UCI Blanchardstown",
+    "UCI",
+    "UCI Cinema",
+    "Blanchardstown Cinema",
+    "The Cinema in Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Community & Culture",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39244,
+   "lng": -6.39141,
+   "source": "https://www.openstreetmap.org/node/776762446",
+   "sources": [
+    "https://www.openstreetmap.org/node/776762446"
+   ],
+   "osm": "node/776762446",
+   "flag": null,
+   "note": null,
+   "prior": 0.2,
+   "abbreviations": []
+  },
+  {
+   "id": "b18-ew7rq5",
+   "q": 18,
+   "canonical": "Castleknock Community Centre",
+   "aliases": [
+    "Laurel Lodge Community Centre",
+    "Castleknock CC"
+   ],
+   "area": "Laurel Lodge",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Laurel Lodge, Dublin 15",
+   "lat": 53.37745,
+   "lng": -6.37879,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": [
+    "Castleknock Community Ctr"
+   ]
+  },
+  {
+   "id": "b18-1xk0fpy",
+   "q": 18,
+   "canonical": "St Brigid's Community Centre",
+   "aliases": [
+    "Beechpark Community Centre"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3851,
+   "lng": -6.37526,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "St Brigid's CC",
+    "St Brigid's",
+    "SBCC",
+    "St Brigid's Community Ctr",
+    "SB CC"
+   ]
+  },
+  {
+   "id": "b18-o8cb2k",
+   "q": 18,
+   "canonical": "Castaheany Community Centre",
+   "aliases": [
+    "Castaheany CC",
+    "Castaheany Centre"
+   ],
+   "area": "Ongar",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.40433,
+   "lng": -6.42436,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Castaheany Community Ctr"
+   ]
+  },
+  {
+   "id": "b18-utardj",
+   "q": 18,
+   "canonical": "Corduff Resource Centre",
+   "aliases": [
+    "Corduff Community Resource Centre",
+    "Corduff Community Centre"
+   ],
+   "area": "Corduff",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Corduff, Dublin 15",
+   "lat": 53.39968,
+   "lng": -6.37744,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Corduff RC",
+    "Corduff Resource Ctr",
+    "CRC"
+   ]
+  },
+  {
+   "id": "b18-16iwe3e",
+   "q": 18,
+   "canonical": "Corduff Sports Centre",
+   "aliases": [
+    "Corduff Sports Hall",
+    "Corduff Leisure Centre"
+   ],
+   "area": "Corduff",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Corduff, Dublin 15",
+   "lat": 53.39968,
+   "lng": -6.37744,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Corduff Sports Ctr",
+    "CSC"
+   ]
+  },
+  {
+   "id": "b18-16q9d16",
+   "q": 18,
+   "canonical": "Diswellstown Community Centre",
+   "aliases": [
+    "Diswellstown CC",
+    "Diswellstown Centre"
+   ],
+   "area": "Diswellstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Diswellstown, Dublin 15",
+   "lat": 53.3692,
+   "lng": -6.38719,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Diswellstown Community Ctr",
+    "DCC"
+   ]
+  },
+  {
+   "id": "b18-2jzgwl",
+   "q": 18,
+   "canonical": "Hartstown Community Centre",
+   "aliases": [
+    "Hartstown CC",
+    "Hartstown Centre"
+   ],
+   "area": "Hartstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Hartstown, Dublin 15",
+   "lat": 53.39331,
+   "lng": -6.42026,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "Hartstown Community Ctr"
+   ]
+  },
+  {
+   "id": "b18-hlwbmt",
+   "q": 18,
+   "canonical": "Huntstown Community Centre",
+   "aliases": [
+    "Huntstown CC",
+    "Huntstown Centre"
+   ],
+   "area": "Huntstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Huntstown, Dublin 15",
+   "lat": 53.40231,
+   "lng": -6.40805,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Huntstown Community Ctr"
+   ]
+  },
+  {
+   "id": "b18-nf3izu",
+   "q": 18,
+   "canonical": "Huntstown Family Resource Centre",
+   "aliases": [
+    "Huntstown FRC"
+   ],
+   "area": "Huntstown",
+   "areaBasis": "web-listing",
+   "category": "Community & Culture",
+   "location": "Huntstown, Dublin 15",
+   "lat": 53.4012,
+   "lng": -6.3877,
+   "source": "https://www.boardmatch.ie/not-for-profit/huntstown-family-resource-centre-clg",
+   "sources": [
+    "https://www.boardmatch.ie/not-for-profit/huntstown-family-resource-centre-clg"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "Huntstown Family Resource Ctr",
+    "HFRC"
+   ]
+  },
+  {
+   "id": "b18-1vjhzj2",
+   "q": 18,
+   "canonical": "Luttrellstown Community Centre",
+   "aliases": [
+    "Luttrellstown CC",
+    "Porterstown Community Centre"
+   ],
+   "area": "Porterstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Porterstown, Dublin 15",
+   "lat": 53.3752,
+   "lng": -6.40902,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Luttrellstown Community Ctr",
+    "LCC"
+   ]
+  },
+  {
+   "id": "b18-1bnwzk6",
+   "q": 18,
+   "canonical": "Mountview Fortlawn Community Centre",
+   "aliases": [
+    "Fortlawn Community Centre",
+    "Mountview Fortlawn",
+    "Mountview Fortlawn Community Youth and Sports Hub",
+    "Mountview Fortlawn Hub"
+   ],
+   "area": "Blakestown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Blakestown, Dublin 15",
+   "lat": 53.39281,
+   "lng": -6.40688,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "MFCYSH",
+    "Mountview Fortlawn CC",
+    "MFCC",
+    "Mountview Fortlawn Community Ctr",
+    "MF CC"
+   ]
+  },
+  {
+   "id": "b18-19x0g2t",
+   "q": 18,
+   "canonical": "Mountview Youth & Community Centre",
+   "aliases": [
+    "Mountview Community Centre",
+    "Mountview Youth Centre"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.39011,
+   "lng": -6.40601,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Mountview Youth & CC",
+    "MYCC",
+    "Mountview Youth & Community Ctr",
+    "MY CC"
+   ]
+  },
+  {
+   "id": "b18-u2zvvi",
+   "q": 18,
+   "canonical": "Mountview Family Resource Centre",
+   "aliases": [
+    "Mountview FRC"
+   ],
+   "area": "Blakestown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Blakestown, Dublin 15",
+   "lat": 53.38898,
+   "lng": -6.40276,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "Mountview Family Resource Ctr",
+    "MFRC"
+   ]
+  },
+  {
+   "id": "b18-1tu96t",
+   "q": 18,
+   "canonical": "Mulhuddart Community Centre",
+   "aliases": [
+    "Mulhuddart CC",
+    "Mulhuddart Centre"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40515,
+   "lng": -6.39397,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "Mulhuddart Community Ctr",
+    "MCC"
+   ]
+  },
+  {
+   "id": "b18-it48ua",
+   "q": 18,
+   "canonical": "Ongar Community Centre",
+   "aliases": [
+    "Ionad Pobail Ongar",
+    "Ongar CC",
+    "Ongar Village Community Centre"
+   ],
+   "area": "Ongar",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.39333,
+   "lng": -6.4405,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Ongar Community Ctr",
+    "OCC"
+   ]
+  },
+  {
+   "id": "b18-xlrkrh",
+   "q": 18,
+   "canonical": "Parslickstown House",
+   "aliases": [
+    "Parslickstown House Community Facility",
+    "Parslickstown Community Centre"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40774,
+   "lng": -6.39998,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b18-nop5o",
+   "q": 18,
+   "canonical": "Phibblestown Community Centre",
+   "aliases": [
+    "Phibblestown CC",
+    "Phibblestown Centre"
+   ],
+   "area": "Ongar",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.39723,
+   "lng": -6.43589,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Phibblestown",
+    "Phibblestown Community Ctr",
+    "PCC"
+   ]
+  },
+  {
+   "id": "b18-65cso8",
+   "q": 18,
+   "canonical": "Tyrrelstown Community Centre",
+   "aliases": [
+    "Tyrrelstown CC",
+    "Tyrrelstown Centre"
+   ],
+   "area": "Tyrrelstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Community & Culture",
+   "location": "Tyrrelstown, Dublin 15",
+   "lat": 53.42317,
+   "lng": -6.38246,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Tyrrelstown Community Ctr",
+    "TCC"
+   ]
+  },
+  {
+   "id": "b18-1pyipyd",
+   "q": 18,
+   "canonical": "Blakestown Community Centre",
+   "aliases": [
+    "Blakestown CC",
+    "Blakestown Centre"
+   ],
+   "area": "Blakestown",
+   "areaBasis": "osm",
+   "category": "Community & Culture",
+   "location": "Blakestown, Dublin 15",
+   "lat": 53.39663,
+   "lng": -6.40023,
+   "source": "https://www.openstreetmap.org/way/57805530",
+   "sources": [
+    "https://www.openstreetmap.org/way/57805530"
+   ],
+   "osm": "way/57805530",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Blakestown Community Ctr",
+    "BCC"
+   ]
+  },
+  {
+   "id": "b18-1l2if5r",
+   "q": 18,
+   "canonical": "Castleknock Parish Centre",
+   "aliases": [
+    "Castleknock Parish Hall"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Community & Culture",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37449,
+   "lng": -6.36292,
+   "source": "https://www.openstreetmap.org/way/266418725",
+   "sources": [
+    "https://www.openstreetmap.org/way/266418725"
+   ],
+   "osm": "way/266418725",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "Castleknock Parish Ctr",
+    "CPC"
+   ]
+  },
+  {
+   "id": "b19-yo4ezm",
+   "q": 19,
+   "canonical": "Circle K",
+   "aliases": [
+    "Topaz",
+    "Circle K Blanchardstown",
+    "Circle K Mulhuddart",
+    "Circle K Hartstown",
+    "Circle K Castleknock",
+    "Circle K Coolmine",
+    "Circle K Navan Road",
+    "Circle K Petrol Station",
+    "Circle K Garage",
+    "Topaz Blanchardstown",
+    "Topaz Garage",
+    "Circle K Clonsilla"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38521,
+   "lng": -6.3963,
+   "source": "https://www.openstreetmap.org/way/49617702",
+   "sources": [
+    "https://www.openstreetmap.org/way/49617702"
+   ],
+   "osm": "way/49617702",
+   "flag": null,
+   "note": null,
+   "prior": 0.3,
+   "abbreviations": [
+    "CK"
+   ]
+  },
+  {
+   "id": "b19-yuu9qg",
+   "q": 19,
+   "canonical": "Applegreen",
+   "aliases": [
+    "Apple Green",
+    "Applegreen Clonsilla",
+    "Applegreen Petrol Station",
+    "Applegreen Garage"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.38335,
+   "lng": -6.4178,
+   "source": "https://www.openstreetmap.org/node/12244654",
+   "sources": [
+    "https://www.openstreetmap.org/node/12244654"
+   ],
+   "osm": "node/12244654",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-8aa1gp",
+   "q": 19,
+   "canonical": "Texaco",
+   "aliases": [
+    "Texaco Blanchardstown",
+    "Texaco Petrol Station",
+    "Texaco Garage"
+   ],
+   "area": "Ballycoolen",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Ballycoolen, Dublin 15",
+   "lat": 53.4139,
+   "lng": -6.3649,
+   "source": "https://www.openstreetmap.org/way/494703822",
+   "sources": [
+    "https://www.openstreetmap.org/way/494703822"
+   ],
+   "osm": "way/494703822",
+   "flag": null,
+   "note": null,
+   "prior": 0.1,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-4ezjt2",
+   "q": 19,
+   "canonical": "Maxol",
+   "aliases": [
+    "Maxol Blanchardstown",
+    "Maxol Petrol Station",
+    "Maxol Garage"
+   ],
+   "area": "Ballycoolen",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Ballycoolen, Dublin 15",
+   "lat": 53.41539,
+   "lng": -6.36238,
+   "source": "https://www.openstreetmap.org/way/494703820",
+   "sources": [
+    "https://www.openstreetmap.org/way/494703820"
+   ],
+   "osm": "way/494703820",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-1vwodfu",
+   "q": 19,
+   "canonical": "Brady's",
+   "aliases": [
+    "Brady's Garage",
+    "Brady's Castleknock",
+    "Brady's of Castleknock",
+    "Brady's Service Station"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37824,
+   "lng": -6.3497,
+   "source": "https://www.openstreetmap.org/way/388905775",
+   "sources": [
+    "https://www.openstreetmap.org/way/388905775"
+   ],
+   "osm": "way/388905775",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-1gj5tew",
+   "q": 19,
+   "canonical": "Tractamotors",
+   "aliases": [
+    "Tracta Motors",
+    "Tractamotors Blanchardstown",
+    "Tractamotors Ford",
+    "Tracta"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39075,
+   "lng": -6.38137,
+   "source": "https://www.openstreetmap.org/way/73648099",
+   "sources": [
+    "https://www.openstreetmap.org/way/73648099"
+   ],
+   "osm": "way/73648099",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-ziqx8j",
+   "q": 19,
+   "canonical": "M3 Mulhuddart Services",
+   "aliases": [
+    "Mulhuddart Services",
+    "M3 Services",
+    "Mulhuddart Service Station",
+    "M3 Mulhuddart",
+    "Mulhuddart Services M3"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40654,
+   "lng": -6.41073,
+   "source": "https://www.openstreetmap.org/way/410942537",
+   "sources": [
+    "https://www.openstreetmap.org/way/410942537"
+   ],
+   "osm": "way/410942537",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "MMS"
+   ]
+  },
+  {
+   "id": "b19-ffq09i",
+   "q": 19,
+   "canonical": "Hutton & Meade",
+   "aliases": [
+    "Hutton Meade",
+    "Hutton & Meade Nissan",
+    "Hutton & Meade Hyundai"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing",
+   "category": "Motoring",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3921,
+   "lng": -6.377,
+   "source": "https://www.goldenpages.ie/q/business/advanced/where/Dublin+15/what/Car_Dealers_/2",
+   "sources": [
+    "https://www.goldenpages.ie/q/business/advanced/where/Dublin+15/what/Car_Dealers_/2"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-h4q9jy",
+   "q": 19,
+   "canonical": "Fort Motors Blanchardstown",
+   "aliases": [
+    "Fort Motors",
+    "Fort Motors Ford"
+   ],
+   "area": "Coolmine",
+   "areaBasis": "web-listing",
+   "category": "Motoring",
+   "location": "Coolmine, Dublin 15",
+   "lat": 53.3797,
+   "lng": -6.395,
+   "source": "https://completecar.ie/car-news/article/4615/Fort-built-in-Blanchardstown",
+   "sources": [
+    "https://completecar.ie/car-news/article/4615/Fort-built-in-Blanchardstown"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "FMB"
+   ]
+  },
+  {
+   "id": "b19-1q2xxhq",
+   "q": 19,
+   "canonical": "Henry & Son",
+   "aliases": [
+    "Ford Henry & Son",
+    "Henry & Son Ford",
+    "Henry & Son Ltd"
+   ],
+   "area": "Coolmine",
+   "areaBasis": "web-listing",
+   "category": "Motoring",
+   "location": "Coolmine, Dublin 15",
+   "lat": 53.3797,
+   "lng": -6.395,
+   "source": "https://www.goldenpages.ie/ford-henry-son-ltd-dublin-15/",
+   "sources": [
+    "https://www.goldenpages.ie/ford-henry-son-ltd-dublin-15/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-13lhgys",
+   "q": 19,
+   "canonical": "Topline Motors",
+   "aliases": [
+    "Topline",
+    "Top Line Motors"
+   ],
+   "area": "Ballycoolen",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Ballycoolen, Dublin 15",
+   "lat": 53.41533,
+   "lng": -6.34403,
+   "source": "https://www.openstreetmap.org/node/10173190502",
+   "sources": [
+    "https://www.openstreetmap.org/node/10173190502"
+   ],
+   "osm": "node/10173190502",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-y9v4jd",
+   "q": 19,
+   "canonical": "Ryan's Garage",
+   "aliases": [
+    "Ryans Garage Ltd",
+    "Ryan's"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3866,
+   "lng": -6.37568,
+   "source": "https://www.openstreetmap.org/way/154360866",
+   "sources": [
+    "https://www.openstreetmap.org/way/154360866"
+   ],
+   "osm": "way/154360866",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-168hky8",
+   "q": 19,
+   "canonical": "Metro Motors",
+   "aliases": [
+    "Metro Motor"
+   ],
+   "area": "Dunsink",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Dunsink, Dublin 15",
+   "lat": 53.38192,
+   "lng": -6.33717,
+   "source": "https://www.openstreetmap.org/way/595861886",
+   "sources": [
+    "https://www.openstreetmap.org/way/595861886"
+   ],
+   "osm": "way/595861886",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b19-1ldlivc",
+   "q": 19,
+   "canonical": "Global Service Centre",
+   "aliases": [
+    "Global Service Center",
+    "Global Motors"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40261,
+   "lng": -6.39899,
+   "source": "https://www.openstreetmap.org/node/3233585896",
+   "sources": [
+    "https://www.openstreetmap.org/node/3233585896"
+   ],
+   "osm": "node/3233585896",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "Global Service Ctr",
+    "GSC"
+   ]
+  },
+  {
+   "id": "b19-1gp6fi2",
+   "q": 19,
+   "canonical": "Porsche Centre",
+   "aliases": [
+    "Porsche",
+    "Porsche Centre Dublin",
+    "Porsche Blanchardstown"
+   ],
+   "area": "Ballycoolen",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Ballycoolen, Dublin 15",
+   "lat": 53.41068,
+   "lng": -6.35428,
+   "source": "https://www.openstreetmap.org/node/1769569808",
+   "sources": [
+    "https://www.openstreetmap.org/node/1769569808"
+   ],
+   "osm": "node/1769569808",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Porsche Ctr"
+   ]
+  },
+  {
+   "id": "b19-8qys6b",
+   "q": 19,
+   "canonical": "7th Gear Gearbox Repair Centre",
+   "aliases": [
+    "7th Gear",
+    "Seventh Gear",
+    "7th Gear Gearbox Repairs"
+   ],
+   "area": "Ballycoolen",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Ballycoolen, Dublin 15",
+   "lat": 53.41072,
+   "lng": -6.35487,
+   "source": "https://www.openstreetmap.org/node/1769569810",
+   "sources": [
+    "https://www.openstreetmap.org/node/1769569810"
+   ],
+   "osm": "node/1769569810",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "7th Gear Gearbox Repair Ctr",
+    "7GGRC"
+   ]
+  },
+  {
+   "id": "b19-1iiwwl7",
+   "q": 19,
+   "canonical": "Junction 6 Car Wash & Valeting",
+   "aliases": [
+    "Junction 6 Car Wash",
+    "J6 Car Wash",
+    "Junction Six Car Wash"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38476,
+   "lng": -6.36513,
+   "source": "https://www.openstreetmap.org/way/1306391154",
+   "sources": [
+    "https://www.openstreetmap.org/way/1306391154"
+   ],
+   "osm": "way/1306391154",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "J6CWV"
+   ]
+  },
+  {
+   "id": "b19-12blrkb",
+   "q": 19,
+   "canonical": "Tyrrelstown Car Wash",
+   "aliases": [
+    "Tyrrelstown Car Valet"
+   ],
+   "area": "Tyrrelstown",
+   "areaBasis": "osm",
+   "category": "Motoring",
+   "location": "Tyrrelstown, Dublin 15",
+   "lat": 53.41956,
+   "lng": -6.38155,
+   "source": "https://www.openstreetmap.org/node/3778530602",
+   "sources": [
+    "https://www.openstreetmap.org/node/3778530602"
+   ],
+   "osm": "node/3778530602",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "TCW"
+   ]
+  },
+  {
+   "id": "b20-1556efs",
+   "q": 20,
+   "canonical": "Giraffe Childcare",
+   "aliases": [
+    "Giraffe",
+    "Giraffe Creche",
+    "Giraffe Childcare Blanchardstown",
+    "Giraffe Childcare Clonsilla",
+    "Giraffe Childcare Rathborne"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.37918,
+   "lng": -6.39646,
+   "source": "https://www.openstreetmap.org/way/250700581",
+   "sources": [
+    "https://www.openstreetmap.org/way/250700581"
+   ],
+   "osm": "way/250700581",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-15bih8q",
+   "q": 20,
+   "canonical": "Castleknock Creche and Day Nursery",
+   "aliases": [
+    "Castleknock Creche",
+    "Castleknock Day Nursery",
+    "Castleknock Day Nursery & Montessori School",
+    "Castleknock Day Nursery and Montessori"
+   ],
+   "area": "Carpenterstown",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Carpenterstown, Dublin 15",
+   "lat": 53.37788,
+   "lng": -6.37938,
+   "source": "https://www.openstreetmap.org/way/27428668",
+   "sources": [
+    "https://www.openstreetmap.org/way/27428668"
+   ],
+   "osm": "way/27428668",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "CCDN"
+   ]
+  },
+  {
+   "id": "b20-1v9b896",
+   "q": 20,
+   "canonical": "Castleknock Montessori",
+   "aliases": [
+    "Castleknock Montessori School"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37471,
+   "lng": -6.36283,
+   "source": "https://www.openstreetmap.org/node/6171514267",
+   "sources": [
+    "https://www.openstreetmap.org/node/6171514267"
+   ],
+   "osm": "node/6171514267",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-m8mksi",
+   "q": 20,
+   "canonical": "Magic Years Crèche & Montessori School",
+   "aliases": [
+    "Magic Years",
+    "Magic Years Creche",
+    "Magic Years Montessori",
+    "Magic Years Creche and Montessori"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.37617,
+   "lng": -6.39261,
+   "source": "https://www.openstreetmap.org/way/190663503",
+   "sources": [
+    "https://www.openstreetmap.org/way/190663503"
+   ],
+   "osm": "way/190663503",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "MYCM",
+    "MYC",
+    "MYCMS",
+    "MYC Montessori"
+   ]
+  },
+  {
+   "id": "b20-1lsj6kj",
+   "q": 20,
+   "canonical": "Tree House Creche",
+   "aliases": [
+    "Treehouse Creche",
+    "The Tree House",
+    "Treehouse"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.3918,
+   "lng": -6.42767,
+   "source": "https://www.openstreetmap.org/way/717447446",
+   "sources": [
+    "https://www.openstreetmap.org/way/717447446"
+   ],
+   "osm": "way/717447446",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "THC"
+   ]
+  },
+  {
+   "id": "b20-1hk3s60",
+   "q": 20,
+   "canonical": "Parkview Creche",
+   "aliases": [
+    "Park View Creche",
+    "Parkview"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3727,
+   "lng": -6.364,
+   "source": "https://headstart.pages.dev/creche/parkview_creche_dublin",
+   "sources": [
+    "https://headstart.pages.dev/creche/parkview_creche_dublin"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-19jhvu",
+   "q": 20,
+   "canonical": "Chrysalis Montessori",
+   "aliases": [
+    "Chrysalis Montessori & Afterschool",
+    "Chrysalis"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3727,
+   "lng": -6.364,
+   "source": "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-e57n7k",
+   "q": 20,
+   "canonical": "The Children's House Montessori School",
+   "aliases": [
+    "Children's House Montessori",
+    "The Children's House"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3727,
+   "lng": -6.364,
+   "source": "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "CHM",
+    "CHMS"
+   ]
+  },
+  {
+   "id": "b20-14wfoly",
+   "q": 20,
+   "canonical": "Little Poppets Creche & Montessori School",
+   "aliases": [
+    "Little Poppets",
+    "Little Poppets Creche",
+    "Little Poppets Montessori"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.3858,
+   "lng": -6.4167,
+   "source": "https://www.goldenpages.ie/local-day-care/clonsilla-dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/clonsilla-dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Little Poppets Creche & Montessori",
+    "LPCM",
+    "LPC",
+    "LPCMS",
+    "LPC Montessori"
+   ]
+  },
+  {
+   "id": "b20-1jjwtmf",
+   "q": 20,
+   "canonical": "Young World Montessori School & Creche",
+   "aliases": [
+    "Young World",
+    "Young World Montessori",
+    "Young World Creche"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.3858,
+   "lng": -6.4167,
+   "source": "https://www.goldenpages.ie/local-day-care/clonsilla-dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/clonsilla-dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "YWMSC"
+   ]
+  },
+  {
+   "id": "b20-1sgyvi9",
+   "q": 20,
+   "canonical": "Blakestown and Mountview NYP Creche",
+   "aliases": [
+    "Blakestown and Mountview Creche",
+    "NYP Creche",
+    "Blakestown Mountview NYP",
+    "Blakestown Creche"
+   ],
+   "area": "Blakestown",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Blakestown, Dublin 15",
+   "lat": 53.3957,
+   "lng": -6.386,
+   "source": "https://headstart.pages.dev/creche/blakestown_and_mountview_nyp_creche_dublin",
+   "sources": [
+    "https://headstart.pages.dev/creche/blakestown_and_mountview_nyp_creche_dublin"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "BMNC"
+   ]
+  },
+  {
+   "id": "b20-huekn",
+   "q": 20,
+   "canonical": "Blanchardstown-Clonsilla Creche & Rainbow Nursery",
+   "aliases": [
+    "Rainbow Nursery",
+    "Blanchardstown Clonsilla Creche",
+    "Rainbow Creche"
+   ],
+   "area": "Hartstown",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Hartstown, Dublin 15",
+   "lat": 53.3965,
+   "lng": -6.4093,
+   "source": "https://www.goldenpages.ie/local-day-care/hartstown-dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/hartstown-dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "BCRN"
+   ]
+  },
+  {
+   "id": "b20-1bouk0o",
+   "q": 20,
+   "canonical": "Seed to Tree Childcare",
+   "aliases": [
+    "Seed to Tree",
+    "Seed 2 Tree"
+   ],
+   "area": "Hansfield",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Hansfield, Dublin 15",
+   "lat": 53.401,
+   "lng": -6.438,
+   "source": "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "STC"
+   ]
+  },
+  {
+   "id": "b20-ecazu7",
+   "q": 20,
+   "canonical": "Kindle Montessori",
+   "aliases": [
+    "Kindle",
+    "Kindle Montessori Huntstown"
+   ],
+   "area": "Huntstown",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Huntstown, Dublin 15",
+   "lat": 53.4012,
+   "lng": -6.3877,
+   "source": "https://www.goldenpages.ie/kindle-montessori-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/kindle-montessori-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-12qxohy",
+   "q": 20,
+   "canonical": "Mi Casa Montessori",
+   "aliases": [
+    "Mi Casa",
+    "Mi Casa Montessori Pre-School",
+    "Mi Casa Preschool"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3921,
+   "lng": -6.377,
+   "source": "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/local-day-care/dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "MCM"
+   ]
+  },
+  {
+   "id": "b20-b4ctbh",
+   "q": 20,
+   "canonical": "Small Steps",
+   "aliases": [
+    "Small Steps Creche",
+    "Small Steps Childcare",
+    "Small Steps Phibblestown"
+   ],
+   "area": "Ongar",
+   "areaBasis": "web-listing",
+   "category": "Childcare",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.3939,
+   "lng": -6.432,
+   "source": "https://fingalcommunityfacilitiesnetwork.ie/centres/phibblestown-community-centre/",
+   "sources": [
+    "https://fingalcommunityfacilitiesnetwork.ie/centres/phibblestown-community-centre/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-1lf5q6o",
+   "q": 20,
+   "canonical": "Links Crèche",
+   "aliases": [
+    "Links Childcare"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.39844,
+   "lng": -6.43191,
+   "source": "https://www.openstreetmap.org/way/678357092",
+   "sources": [
+    "https://www.openstreetmap.org/way/678357092"
+   ],
+   "osm": "way/678357092",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-16hiqb0",
+   "q": 20,
+   "canonical": "Little People Academy",
+   "aliases": [
+    "Little People",
+    "Little Peoples Academy"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40294,
+   "lng": -6.40437,
+   "source": "https://www.openstreetmap.org/node/1137632346",
+   "sources": [
+    "https://www.openstreetmap.org/node/1137632346"
+   ],
+   "osm": "node/1137632346",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "LPA"
+   ]
+  },
+  {
+   "id": "b20-1ras9vu",
+   "q": 20,
+   "canonical": "The Cottage Playschool",
+   "aliases": [
+    "The Cottage"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40207,
+   "lng": -6.39665,
+   "source": "https://www.openstreetmap.org/node/3233585911",
+   "sources": [
+    "https://www.openstreetmap.org/node/3233585911"
+   ],
+   "osm": "node/3233585911",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-gkx56t",
+   "q": 20,
+   "canonical": "Cocoon Childcare",
+   "aliases": [
+    "Cocoon",
+    "Cocoon Creche"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.39849,
+   "lng": -6.43604,
+   "source": "https://www.openstreetmap.org/way/436740314",
+   "sources": [
+    "https://www.openstreetmap.org/way/436740314"
+   ],
+   "osm": "way/436740314",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-1608bow",
+   "q": 20,
+   "canonical": "Busy Buzzing Bees",
+   "aliases": [
+    "Busy Bees",
+    "Busy Buzzing Bees Creche"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.38708,
+   "lng": -6.44089,
+   "source": "https://www.openstreetmap.org/node/12843981576",
+   "sources": [
+    "https://www.openstreetmap.org/node/12843981576"
+   ],
+   "osm": "node/12843981576",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "BBB"
+   ]
+  },
+  {
+   "id": "b20-bshck1",
+   "q": 20,
+   "canonical": "Early Learners Montessori",
+   "aliases": [
+    "Early Learners",
+    "Early Learners Ongar"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.39555,
+   "lng": -6.43945,
+   "source": "https://www.openstreetmap.org/node/6345515750",
+   "sources": [
+    "https://www.openstreetmap.org/node/6345515750"
+   ],
+   "osm": "node/6345515750",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "ELM"
+   ]
+  },
+  {
+   "id": "b20-v0u2dp",
+   "q": 20,
+   "canonical": "Corduff Childcare",
+   "aliases": [
+    "Corduff Creche",
+    "Corduff Childcare Centre"
+   ],
+   "area": "Corduff",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Corduff, Dublin 15",
+   "lat": 53.39866,
+   "lng": -6.37856,
+   "source": "https://www.openstreetmap.org/way/844409065",
+   "sources": [
+    "https://www.openstreetmap.org/way/844409065"
+   ],
+   "osm": "way/844409065",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-3487is",
+   "q": 20,
+   "canonical": "Millepede Kindergarten",
+   "aliases": [
+    "Millepede",
+    "Millipede Kindergarten",
+    "Millipede"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38654,
+   "lng": -6.37314,
+   "source": "https://www.openstreetmap.org/way/283809403",
+   "sources": [
+    "https://www.openstreetmap.org/way/283809403"
+   ],
+   "osm": "way/283809403",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b20-1lh9ogi",
+   "q": 20,
+   "canonical": "Waterville's Little Stars",
+   "aliases": [
+    "Waterville Little Stars",
+    "Little Stars"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39336,
+   "lng": -6.36755,
+   "source": "https://www.openstreetmap.org/node/1233535029",
+   "sources": [
+    "https://www.openstreetmap.org/node/1233535029"
+   ],
+   "osm": "node/1233535029",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "WLS"
+   ]
+  },
+  {
+   "id": "b20-1edr7nv",
+   "q": 20,
+   "canonical": "Grove Playgroup",
+   "aliases": [],
+   "area": "Carpenterstown",
+   "areaBasis": "osm",
+   "category": "Childcare",
+   "location": "Carpenterstown, Dublin 15",
+   "lat": 53.37792,
+   "lng": -6.37231,
+   "source": "https://www.openstreetmap.org/way/661556346",
+   "sources": [
+    "https://www.openstreetmap.org/way/661556346"
+   ],
+   "osm": "way/661556346",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "Gr Playgroup"
+   ]
+  },
+  {
+   "id": "b21-3772wh",
+   "q": 21,
+   "canonical": "AIB",
+   "aliases": [
+    "Allied Irish Bank",
+    "Allied Irish Banks",
+    "AIB Bank",
+    "AIB Blanchardstown",
+    "AIB TU Dublin"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38973,
+   "lng": -6.3897,
+   "source": "https://www.openstreetmap.org/way/27033754",
+   "sources": [
+    "https://www.openstreetmap.org/way/27033754"
+   ],
+   "osm": "way/27033754",
+   "flag": null,
+   "note": null,
+   "prior": 0.22,
+   "abbreviations": []
+  },
+  {
+   "id": "b21-8ylout",
+   "q": 21,
+   "canonical": "Bank of Ireland",
+   "aliases": [
+    "Bank of Ireland Blanchardstown",
+    "BOI Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38701,
+   "lng": -6.37699,
+   "source": "https://www.openstreetmap.org/way/112521418",
+   "sources": [
+    "https://www.openstreetmap.org/way/112521418"
+   ],
+   "osm": "way/112521418",
+   "flag": null,
+   "note": null,
+   "prior": 0.22,
+   "abbreviations": [
+    "BOI",
+    "B of I"
+   ]
+  },
+  {
+   "id": "b21-18s3d6g",
+   "q": 21,
+   "canonical": "Permanent TSB",
+   "aliases": [
+    "PTSB",
+    "Perm TSB",
+    "TSB",
+    "Permanent TSB Blanchardstown",
+    "Irish Permanent",
+    "PTSB Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38591,
+   "lng": -6.37419,
+   "source": "https://www.openstreetmap.org/way/391799132",
+   "sources": [
+    "https://www.openstreetmap.org/way/391799132"
+   ],
+   "osm": "way/391799132",
+   "flag": null,
+   "note": null,
+   "prior": 0.1,
+   "abbreviations": []
+  },
+  {
+   "id": "b21-qviucu",
+   "q": 21,
+   "canonical": "Community Credit Union",
+   "aliases": [
+    "Community CU",
+    "Blanchardstown Credit Union",
+    "Blanchardstown and District Credit Union",
+    "Clonsilla Credit Union",
+    "Credit Union",
+    "Credit Union Blanchardstown",
+    "Castleknock Credit Union"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39224,
+   "lng": -6.39226,
+   "source": "https://www.openstreetmap.org/node/3228176230",
+   "sources": [
+    "https://www.openstreetmap.org/node/3228176230"
+   ],
+   "osm": "node/3228176230",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": [
+    "CCU"
+   ]
+  },
+  {
+   "id": "b21-1xie9f5",
+   "q": 21,
+   "canonical": "Blanchardstown Post Office",
+   "aliases": [
+    "Blanchardstown Village Post Office",
+    "Blanch Post Office",
+    "Main Street Post Office",
+    "Blanchardstown PO"
+   ],
+   "area": "Blanchardstown Village",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Blanchardstown Village, Dublin 15",
+   "lat": 53.38663,
+   "lng": -6.37826,
+   "source": "https://www.openstreetmap.org/node/70828975",
+   "sources": [
+    "https://www.openstreetmap.org/node/70828975"
+   ],
+   "osm": "node/70828975",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": [
+    "BPO"
+   ]
+  },
+  {
+   "id": "b21-135szte",
+   "q": 21,
+   "canonical": "Blanchardstown Centre Post Office",
+   "aliases": [
+    "Blanchardstown Shopping Centre Post Office",
+    "Post Office Blanchardstown Centre",
+    "Blanch Centre Post Office"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39216,
+   "lng": -6.39202,
+   "source": "https://www.openstreetmap.org/node/141882913",
+   "sources": [
+    "https://www.openstreetmap.org/node/141882913"
+   ],
+   "osm": "node/141882913",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": [
+    "Blanchardstown Centre PO",
+    "BCPO",
+    "Blanchardstown Ctr Post Office",
+    "Blanchardstown Ctr PO"
+   ]
+  },
+  {
+   "id": "b21-l4nxpl",
+   "q": 21,
+   "canonical": "Castleknock Post Office",
+   "aliases": [
+    "Castlecourt Post Office",
+    "Castleknock PO"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37337,
+   "lng": -6.36124,
+   "source": "https://www.openstreetmap.org/node/6679891935",
+   "sources": [
+    "https://www.openstreetmap.org/node/6679891935"
+   ],
+   "osm": "node/6679891935",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b21-eiem79",
+   "q": 21,
+   "canonical": "Mountview Post Office",
+   "aliases": [
+    "Mountview PO"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.39046,
+   "lng": -6.40484,
+   "source": "https://www.openstreetmap.org/node/12081492884",
+   "sources": [
+    "https://www.openstreetmap.org/node/12081492884"
+   ],
+   "osm": "node/12081492884",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b21-14uyxjl",
+   "q": 21,
+   "canonical": "Mulhuddart Post Office",
+   "aliases": [
+    "Mulhuddart PO"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Money & Post",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40305,
+   "lng": -6.3985,
+   "source": "https://www.openstreetmap.org/node/3233585894",
+   "sources": [
+    "https://www.openstreetmap.org/node/3233585894"
+   ],
+   "osm": "node/3233585894",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b21-1eukig",
+   "q": 21,
+   "canonical": "Clonsilla Post Office",
+   "aliases": [
+    "Weaver's Row Post Office",
+    "Clonsilla PO"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "web-listing",
+   "category": "Money & Post",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.3858,
+   "lng": -6.4167,
+   "source": "https://www.anpost.com/Commerce/Postal-Services/Next-Day-Delivery",
+   "sources": [
+    "https://www.anpost.com/Commerce/Postal-Services/Next-Day-Delivery"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b21-zd0ja9",
+   "q": 21,
+   "canonical": "Hartstown Post Office",
+   "aliases": [
+    "Hartstown Shopping Centre Post Office",
+    "Hartstown PO"
+   ],
+   "area": "Hartstown",
+   "areaBasis": "web-listing",
+   "category": "Money & Post",
+   "location": "Hartstown, Dublin 15",
+   "lat": 53.3965,
+   "lng": -6.4093,
+   "source": "https://www.anpost.com/Commerce/Postal-Services/Next-Day-Delivery",
+   "sources": [
+    "https://www.anpost.com/Commerce/Postal-Services/Next-Day-Delivery"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "HPO"
+   ]
+  },
+  {
+   "id": "b22-4dd9iq",
+   "q": 22,
+   "canonical": "Millennium Park Playground",
+   "aliases": [
+    "Millennium Playground",
+    "Millenium Play Ground",
+    "Millennium Park",
+    "Millenium Park Playground",
+    "Millennium Regional Park Playground",
+    "Blanchardstown Millennium Park Playground"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38795,
+   "lng": -6.40022,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.2,
+   "abbreviations": [
+    "Millennium Pk Playground",
+    "MPP"
+   ]
+  },
+  {
+   "id": "b22-d74c5v",
+   "q": 22,
+   "canonical": "Millennium Park Skatepark",
+   "aliases": [
+    "Millennium Skate Park",
+    "Millenium Skate Park",
+    "Blanchardstown Skatepark",
+    "Blanch Skatepark",
+    "Skatepark",
+    "Skate Park"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38842,
+   "lng": -6.40013,
+   "source": "https://www.openstreetmap.org/way/256407738",
+   "sources": [
+    "https://www.openstreetmap.org/way/256407738"
+   ],
+   "osm": "way/256407738",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "Millennium Pk Skatepark",
+    "MPS"
+   ]
+  },
+  {
+   "id": "b22-1enrivd",
+   "q": 22,
+   "canonical": "Waterville Playground",
+   "aliases": [
+    "Waterville Park Playground",
+    "Tolka Valley Playground",
+    "Waterville Tolka Valley Playground",
+    "Waterville Park"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3914,
+   "lng": -6.37451,
+   "source": "https://www.openstreetmap.org/way/72468223",
+   "sources": [
+    "https://www.openstreetmap.org/way/72468223"
+   ],
+   "osm": "way/72468223",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-plhmxt",
+   "q": 22,
+   "canonical": "Ongar Playground",
+   "aliases": [
+    "Ongar Children's Playground",
+    "Ongar Park Playground",
+    "Ongar Village Playground"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.39519,
+   "lng": -6.43721,
+   "source": "https://www.openstreetmap.org/way/73910429",
+   "sources": [
+    "https://www.openstreetmap.org/way/73910429"
+   ],
+   "osm": "way/73910429",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-8kugq7",
+   "q": 22,
+   "canonical": "Beech Park Playground",
+   "aliases": [
+    "Beechpark Playground",
+    "Beech Park",
+    "Beechpark"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.38151,
+   "lng": -6.42514,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "Beech Pk Playground",
+    "BPP"
+   ]
+  },
+  {
+   "id": "b22-6vatnk",
+   "q": 22,
+   "canonical": "Collegefort Playground",
+   "aliases": [
+    "College Fort Playground",
+    "Collegefort",
+    "Collegefort Park"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.36968,
+   "lng": -6.37407,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-3mcn41",
+   "q": 22,
+   "canonical": "Corduff Park Playground",
+   "aliases": [
+    "Corduff Playground",
+    "Corduff Facilities Park",
+    "Corduff Park"
+   ],
+   "area": "Corduff",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Corduff, Dublin 15",
+   "lat": 53.39901,
+   "lng": -6.37841,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "Corduff Pk Playground",
+    "CPP"
+   ]
+  },
+  {
+   "id": "b22-12kiobb",
+   "q": 22,
+   "canonical": "Fortlawn Playground",
+   "aliases": [
+    "Fortlawn Park Playground",
+    "Fortlawn Park",
+    "Fortlawn"
+   ],
+   "area": "Blakestown",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Blakestown, Dublin 15",
+   "lat": 53.39308,
+   "lng": -6.4068,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-186he69",
+   "q": 22,
+   "canonical": "Barnwell Playground",
+   "aliases": [
+    "Barnwell Park Playground",
+    "Hansfield Playground",
+    "Barnwell"
+   ],
+   "area": "Hansfield",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Hansfield, Dublin 15",
+   "lat": 53.39156,
+   "lng": -6.44473,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-y9k0ru",
+   "q": 22,
+   "canonical": "Mulhuddart Community Centre Playground",
+   "aliases": [
+    "Mulhuddart Playground",
+    "Church Road Playground"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40504,
+   "lng": -6.39432,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Mulhuddart Community Ctr Playground",
+    "MCCP"
+   ]
+  },
+  {
+   "id": "b22-1vpron2",
+   "q": 22,
+   "canonical": "Parnell Estate Playground",
+   "aliases": [
+    "Parnell Playground",
+    "Parnell Estate"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.40597,
+   "lng": -6.39831,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "PEP"
+   ]
+  },
+  {
+   "id": "b22-1kgi0ln",
+   "q": 22,
+   "canonical": "Riverwood Playground",
+   "aliases": [
+    "Riverwood Park Playground",
+    "Riverwood"
+   ],
+   "area": "Carpenterstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Carpenterstown, Dublin 15",
+   "lat": 53.37618,
+   "lng": -6.40089,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-1bzorpj",
+   "q": 22,
+   "canonical": "Tyrrelstown Playground",
+   "aliases": [
+    "Curragh Hall Playground",
+    "French Park Playground",
+    "Tyrrelstown Park Playground"
+   ],
+   "area": "Tyrrelstown",
+   "areaBasis": "fingal-open-data",
+   "category": "Play & Golf",
+   "location": "Tyrrelstown, Dublin 15",
+   "lat": 53.41541,
+   "lng": -6.38767,
+   "source": "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/363085bfd8b740e48b7ab0c86d69c47a_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-1ggqkj7",
+   "q": 22,
+   "canonical": "Fort Lucan",
+   "aliases": [
+    "Fort Lucan Adventure Centre",
+    "Fort Lucan Adventure Playground",
+    "Fort Lucan Westmanstown"
+   ],
+   "area": "Westmanstown",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Westmanstown, Dublin 15",
+   "lat": 53.37051,
+   "lng": -6.44081,
+   "source": "https://www.openstreetmap.org/way/33696350",
+   "sources": [
+    "https://www.openstreetmap.org/way/33696350"
+   ],
+   "osm": "way/33696350",
+   "flag": "Despite the name, Fort Lucan is in Westmanstown on the Dublin 15 side of the Liffey.",
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b22-d9llfp",
+   "q": 22,
+   "canonical": "Castleknock Golf Club",
+   "aliases": [
+    "Castleknock Golf and Country Club",
+    "Castleknock Golf Course",
+    "Castleknock Golf"
+   ],
+   "area": "Porterstown",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Porterstown, Dublin 15",
+   "lat": 53.36539,
+   "lng": -6.39816,
+   "source": "https://www.openstreetmap.org/way/50897169",
+   "sources": [
+    "https://www.openstreetmap.org/way/50897169"
+   ],
+   "osm": "way/50897169",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": [
+    "CGC",
+    "Castleknock GC"
+   ]
+  },
+  {
+   "id": "b22-1g8ripu",
+   "q": 22,
+   "canonical": "Luttrellstown Castle Golf Club",
+   "aliases": [
+    "Luttrellstown Golf Course",
+    "Luttrellstown Golf Club",
+    "Luttrellstown Castle Golf",
+    "Luttrellstown Golf",
+    "Luttrellstown Castle Golf and Country Club",
+    "Luttrellstown Castle Golf Course"
+   ],
+   "area": "Luttrellstown",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Luttrellstown, Dublin 15",
+   "lat": 53.37542,
+   "lng": -6.41866,
+   "source": "https://www.openstreetmap.org/way/38690403",
+   "sources": [
+    "https://www.openstreetmap.org/way/38690403"
+   ],
+   "osm": "way/38690403",
+   "flag": null,
+   "note": null,
+   "prior": 0.1,
+   "abbreviations": [
+    "Luttrellstown Castle GC",
+    "Luttrellstown Castle",
+    "LCGC"
+   ]
+  },
+  {
+   "id": "b22-165m5pp",
+   "q": 22,
+   "canonical": "Westmanstown Golf Club",
+   "aliases": [
+    "Westmanstown Golf Course",
+    "Westmanstown Golf",
+    "Westmanstown GC"
+   ],
+   "area": "Westmanstown",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Westmanstown, Dublin 15",
+   "lat": 53.37621,
+   "lng": -6.44484,
+   "source": "https://www.openstreetmap.org/way/33696339",
+   "sources": [
+    "https://www.openstreetmap.org/way/33696339"
+   ],
+   "osm": "way/33696339",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": [
+    "WGC"
+   ]
+  },
+  {
+   "id": "b22-1e8t4f6",
+   "q": 22,
+   "canonical": "Elm Green Golf Club",
+   "aliases": [
+    "Elmgreen Golf Club",
+    "Elm Green",
+    "Elmgreen",
+    "Elm Green Golf Course",
+    "Elmgreen Golf Course",
+    "Elmgreen Golf Centre",
+    "Elm Green Golf Centre"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3847,
+   "lng": -6.3494,
+   "source": "https://www.openstreetmap.org/way/24497537",
+   "sources": [
+    "https://www.openstreetmap.org/way/24497537"
+   ],
+   "osm": "way/24497537",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": [
+    "Elm Green GC",
+    "EGGC",
+    "EG GC"
+   ]
+  },
+  {
+   "id": "b22-1jfg7nw",
+   "q": 22,
+   "canonical": "Elm Green Pitch and Putt",
+   "aliases": [
+    "Elmgreen Pitch and Putt",
+    "Elm Green P&P"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Play & Golf",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.38808,
+   "lng": -6.34904,
+   "source": "https://www.openstreetmap.org/way/43162982",
+   "sources": [
+    "https://www.openstreetmap.org/way/43162982"
+   ],
+   "osm": "way/43162982",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "EGPP",
+    "EG P&P"
+   ]
+  },
+  {
+   "id": "b23-fw34st",
+   "q": 23,
+   "canonical": "12th Lock",
+   "aliases": [
+    "Twelfth Lock",
+    "Lock 12",
+    "12th Lock Royal Canal",
+    "Royal Canal 12th Lock"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3824,
+   "lng": -6.3665,
+   "source": "https://www.openstreetmap.org/way/39505654",
+   "sources": [
+    "https://www.openstreetmap.org/way/39505654"
+   ],
+   "osm": "way/39505654",
+   "flag": null,
+   "note": null,
+   "prior": 0.3,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-ldajho",
+   "q": 23,
+   "canonical": "11th Lock",
+   "aliases": [
+    "Eleventh Lock",
+    "Lock 11",
+    "11th Lock Royal Canal"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3807,
+   "lng": -6.3521,
+   "source": "https://www.openstreetmap.org/way/258338584",
+   "sources": [
+    "https://www.openstreetmap.org/way/258338584"
+   ],
+   "osm": "way/258338584",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-n06nwx",
+   "q": 23,
+   "canonical": "Granard Bridge",
+   "aliases": [
+    "Castleknock Bridge",
+    "Granard Br"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3819,
+   "lng": -6.3703,
+   "source": "https://www.openstreetmap.org/way/4934349",
+   "sources": [
+    "https://www.openstreetmap.org/way/4934349"
+   ],
+   "osm": "way/4934349",
+   "flag": null,
+   "note": null,
+   "prior": 0.1,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-1ov8bfc",
+   "q": 23,
+   "canonical": "Talbot Bridge",
+   "aliases": [
+    "Talbot Br",
+    "12th Lock Bridge"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3824,
+   "lng": -6.3658,
+   "source": "https://www.openstreetmap.org/way/1568326276",
+   "sources": [
+    "https://www.openstreetmap.org/way/1568326276"
+   ],
+   "osm": "way/1568326276",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-pvbcgk",
+   "q": 23,
+   "canonical": "Ranelagh Bridge",
+   "aliases": [
+    "Ranelagh Br"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3826,
+   "lng": -6.3611,
+   "source": "https://www.openstreetmap.org/way/23011069",
+   "sources": [
+    "https://www.openstreetmap.org/way/23011069"
+   ],
+   "osm": "way/23011069",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-x046t4",
+   "q": 23,
+   "canonical": "New Dunsink Lane Bridge",
+   "aliases": [
+    "Dunsink Lane Bridge",
+    "Dunsink Bridge"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3819,
+   "lng": -6.3573,
+   "source": "https://www.openstreetmap.org/way/23053719",
+   "sources": [
+    "https://www.openstreetmap.org/way/23053719"
+   ],
+   "osm": "way/23053719",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "New Dunsink Ln Bridge",
+    "NDLB"
+   ]
+  },
+  {
+   "id": "b23-pozkb5",
+   "q": 23,
+   "canonical": "Kirkpatrick Bridge",
+   "aliases": [
+    "Coolmine Bridge",
+    "Kirkpatrick Br",
+    "Kilpatrick Bridge"
+   ],
+   "area": "Coolmine",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Coolmine, Dublin 15",
+   "lat": 53.3777,
+   "lng": -6.3923,
+   "source": "https://www.openstreetmap.org/way/568706910",
+   "sources": [
+    "https://www.openstreetmap.org/way/568706910"
+   ],
+   "osm": "way/568706910",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-17c2ud2",
+   "q": 23,
+   "canonical": "Dr Troy Bridge",
+   "aliases": [
+    "Doctor Troy Bridge",
+    "Troy Bridge",
+    "Dr Troy Br"
+   ],
+   "area": "Porterstown",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Porterstown, Dublin 15",
+   "lat": 53.3786,
+   "lng": -6.4026,
+   "source": "https://www.openstreetmap.org/way/4716326",
+   "sources": [
+    "https://www.openstreetmap.org/way/4716326"
+   ],
+   "osm": "way/4716326",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "DTB"
+   ]
+  },
+  {
+   "id": "b23-b0l1n1",
+   "q": 23,
+   "canonical": "Kennan Bridge",
+   "aliases": [
+    "Keenan Bridge",
+    "Kenan Bridge",
+    "Porterstown Bridge",
+    "Kennan Br"
+   ],
+   "area": "Porterstown",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Porterstown, Dublin 15",
+   "lat": 53.3796,
+   "lng": -6.4055,
+   "source": "https://www.openstreetmap.org/way/568708369",
+   "sources": [
+    "https://www.openstreetmap.org/way/568708369"
+   ],
+   "osm": "way/568708369",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-1p1o8h9",
+   "q": 23,
+   "canonical": "Callaghan Bridge",
+   "aliases": [
+    "Clonsilla Bridge",
+    "Callaghan Br",
+    "Callaghans Bridge"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.3831,
+   "lng": -6.4228,
+   "source": "https://www.openstreetmap.org/way/568708370",
+   "sources": [
+    "https://www.openstreetmap.org/way/568708370"
+   ],
+   "osm": "way/568708370",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-duwr6f",
+   "q": 23,
+   "canonical": "Pakenham Bridge",
+   "aliases": [
+    "Packenham Bridge",
+    "Pakenham Br"
+   ],
+   "area": "Ongar",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Ongar, Dublin 15",
+   "lat": 53.3842,
+   "lng": -6.4403,
+   "source": "https://www.openstreetmap.org/node/2820807030",
+   "sources": [
+    "https://www.openstreetmap.org/node/2820807030"
+   ],
+   "osm": "node/2820807030",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-1c7qwkm",
+   "q": 23,
+   "canonical": "Collins Bridge",
+   "aliases": [
+    "Collins Br"
+   ],
+   "area": "Westmanstown",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Westmanstown, Dublin 15",
+   "lat": 53.3714,
+   "lng": -6.4569,
+   "source": "https://www.openstreetmap.org/way/568708376",
+   "sources": [
+    "https://www.openstreetmap.org/way/568708376"
+   ],
+   "osm": "way/568708376",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-1wztjz5",
+   "q": 23,
+   "canonical": "Farmleigh Bridge",
+   "aliases": [
+    "Farmleigh Br"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3613,
+   "lng": -6.3653,
+   "source": "https://www.openstreetmap.org/way/568713820",
+   "sources": [
+    "https://www.openstreetmap.org/way/568713820"
+   ],
+   "osm": "way/568713820",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b23-1l1uwpv",
+   "q": 23,
+   "canonical": "West-Link Bridge",
+   "aliases": [
+    "Westlink Bridge",
+    "Westlink",
+    "West Link",
+    "M50 West-Link Bridge",
+    "M50 Bridge",
+    "Westlink Toll Bridge",
+    "M50 Liffey Bridge"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Bridges & Locks",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3617,
+   "lng": -6.3828,
+   "source": "https://www.openstreetmap.org/way/611989404",
+   "sources": [
+    "https://www.openstreetmap.org/way/611989404"
+   ],
+   "osm": "way/611989404",
+   "flag": "Carries the M50 over the Liffey between Castleknock and Palmerstown; counted for its Castleknock (north) end.",
+   "note": null,
+   "prior": 0.08,
    "abbreviations": []
   }
  ],
