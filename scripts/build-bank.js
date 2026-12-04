@@ -23,7 +23,7 @@ const { abbreviationsFor, resolveCollisions } = require('../lib/abbrev');
 const ExtraBank = require('./bank-extra');
 
 const raw = JSON.parse(fs.readFileSync(path.join(__dirname, 'osm-raw', 'nominatim.json'), 'utf8'));
-const GENERATED = '2026-11-19';
+const GENERATED = '2026-12-04';
 const QCAT = Object.fromEntries(D.ALL_QUESTIONS.map(q => [q.n, q.category]));
 const osmUrl = e => `https://www.openstreetmap.org/${e.osm_type}/${e.osm_id}`;
 
@@ -274,7 +274,7 @@ for (const a of bankAnswers) if (!D.CENTROIDS[a.area] && !areas[a.area]) areas[a
 for (const a of bankAnswers) if (a.lat < D.COVERAGE.bbox.minLat || a.lat > D.COVERAGE.bbox.maxLat || a.lng < D.COVERAGE.bbox.minLng || a.lng > D.COVERAGE.bbox.maxLng) throw new Error(`Outside box: ${a.canonical}`);
 
 const bank = {
-  version: 3, generatedAt: GENERATED,
+  version: 4, generatedAt: GENERATED,   // bump whenever answers are added: live stores only re-sync when this goes up
   attribution: 'Coordinates and names \u00A9 OpenStreetMap contributors, ODbL 1.0 \u2014 https://www.openstreetmap.org/copyright; Fingal County Council open data (CC BY 4.0)',
   areas, answers: bankAnswers, enrich,
 };

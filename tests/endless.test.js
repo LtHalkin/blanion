@@ -202,3 +202,14 @@ test('Day 004: seven brand-new categories, each with a real answer list, abbrevi
   }
   assert.equal(last.play.done, true);
 });
+
+test('a live store saved before Day 004 (bank v3) picks up the new categories on its next load', () => {
+  const { blankState, syncSeeds } = require('../lib/state');
+  const live = blankState('2026-12-01');
+  live.answers = live.answers.filter(a => a.q < 17);                 // what was deployed yesterday
+  live.meta.seedVersion = 3;
+  const r = syncSeeds(live);
+  assert.ok(r && r.added >= 128, JSON.stringify(r));
+  for (const q of [17, 18, 19, 20, 21, 22, 23]) assert.ok(live.answers.filter(a => a.q === q).length >= 11, `q${q}`);
+  assert.equal(syncSeeds(live), null, 'second load is a no-op');
+});
