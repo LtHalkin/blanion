@@ -172,27 +172,29 @@ const LIST = [
 ];
 
 const CENTROIDS = require('../lib/day001').CENTROIDS;
-function build(bankCentroids = {}) {
+function buildFrom(list, bankCentroids = {}) {
   const out = [];
-  for (const [q, canonical, area, o] of LIST) {
+  for (const [q, canonical, area, o] of list) {
     let lat, lng, source, osm = null, basis;
     if (o.osm) {
       const hits = harvest.filter(e => e.name && e.name.toLowerCase() === o.osm.toLowerCase() && (!o.type || `${e.category}/${e.type}` === o.type));
-      if (!hits.length) throw new Error(`Day 4: OSM element not found: "${o.osm}"${o.type ? ' (' + o.type + ')' : ''}`);
+      if (!hits.length) throw new Error(`Bank list: OSM element not found: "${o.osm}"${o.type ? ' (' + o.type + ')' : ''}`);
       const c = CENTROIDS[area] || bankCentroids[area];
       const e = c ? hits.sort((a, b) => Math.hypot(a.lat - c[0], a.lon - c[1]) - Math.hypot(b.lat - c[0], b.lon - c[1]))[0] : hits[0];   // the branch nearest the stated area
       lat = e.lat; lng = e.lon; osm = `${e.osm_type}/${e.osm_id}`; source = osmUrl(osm); basis = 'osm';
     } else if (o.at) { [lat, lng, osm] = o.at; source = osmUrl(osm); basis = 'osm'; }
     else if (o.fcc) { [lat, lng] = o.fcc; source = o.src; basis = 'fingal-open-data'; }
     else if (o.web) {
-      const c = CENTROIDS[area] || bankCentroids[area]; if (!c) throw new Error(`Day 4: no centroid for ${area}`);
-      [lat, lng] = c; source = o.web; basis = 'web-listing';
-    } else throw new Error(`Day 4: no source for ${canonical}`);
+      const c = o.ll || CENTROIDS[area] || bankCentroids[area]; if (!c) throw new Error(`Bank list: no centroid for ${area}`);
+      [lat, lng] = c; source = o.web; basis = o.ll ? 'web-listing+venue' : 'web-listing';
+    } else throw new Error(`Bank list: no source for ${canonical}`);
     out.push({ q, canonical, area, lat: +(+lat).toFixed(5), lng: +(+lng).toFixed(5), source, osm, basis, aliases: o.aliases || [], abbr: o.abbr || [], prior: o.prior != null ? o.prior : 0.01, flag: o.flag || null });
   }
   const seen = new Set();
-  for (const a of out) { const k = a.q + ':' + norm(a.canonical); if (seen.has(k)) throw new Error(`Day 4: duplicate ${a.canonical}`); seen.add(k); }
+  for (const a of out) { const k = a.q + ':' + norm(a.canonical); if (seen.has(k)) throw new Error(`Bank list: duplicate ${a.canonical}`); seen.add(k); }
   return out;
 }
 
-module.exports = { build, LIST };
+const build = (bankCentroids = {}) => buildFrom(LIST, bankCentroids);
+
+module.exports = { build, buildFrom, LIST };

@@ -13,9 +13,9 @@ function setup() {
   return { store, call };
 }
 
-test('endless info lists all 23 categories (16 + the seven Day 004 ones) with live bank sizes', async () => {
+test('endless info lists all 30 categories (16 + seven for Day 004 + seven for Day 007) with live bank sizes', async () => {
   const { call } = setup(); const r = (await call('GET', '/api/endless/info')).body;
-  assert.equal(r.questions.length, 23); assert.ok(r.questions.every(q => q.known >= 3)); assert.equal(r.startLives, 3); assert.equal(r.tiers.length, 6);
+  assert.equal(r.questions.length, 30); assert.ok(r.questions.every(q => q.known >= 3)); assert.equal(r.startLives, 3); assert.equal(r.tiers.length, 6);
 });
 
 test('answers resolve exactly like the daily game, with a rarity tier and points', async () => {
@@ -206,10 +206,58 @@ test('Day 004: seven brand-new categories, each with a real answer list, abbrevi
 test('a live store saved before Day 004 (bank v3) picks up the new categories on its next load', () => {
   const { blankState, syncSeeds } = require('../lib/state');
   const live = blankState('2026-12-01');
-  live.answers = live.answers.filter(a => a.q < 17);                 // what was deployed yesterday
+  live.answers = live.answers.filter(a => a.q < 17);                 // what was deployed before Day 004
   live.meta.seedVersion = 3;
   const r = syncSeeds(live);
-  assert.ok(r && r.added >= 128, JSON.stringify(r));
+  assert.ok(r && r.added >= 128 + 117, JSON.stringify(r));
   for (const q of [17, 18, 19, 20, 21, 22, 23]) assert.ok(live.answers.filter(a => a.q === q).length >= 11, `q${q}`);
   assert.equal(syncSeeds(live), null, 'second load is a no-op');
+});
+
+test('Day 007: seven more new categories, every name/alias/abbreviation resolves to exactly one answer', async () => {
+  const D = require('../lib/day001'), E = require('../lib/engine');
+  const { addDays, dateKey } = require('../lib/util');
+  const { store, call } = setup();
+  assert.deepEqual(D.DAY7.map(x => x.q), [24, 30, 25, 26, 27, 28, 29]);
+  const used = [...D.QUESTIONS.map(x => x.n), ...[D.DAY2, D.DAY3, D.DAY4].flat().map(x => x.q)];
+  assert.ok(D.DAY7.every(x => !used.includes(x.q)), 'none asked before');
+  const accepted = store.db.answers.filter(a => E.accepted(a));
+  for (const { q } of D.DAY7) {
+    const list = accepted.filter(a => a.q === q); assert.ok(list.length >= 8, `q${q} has ${list.length}`);
+    const idx = E.buildIndex(accepted, q);
+    for (const a of list) for (const nm of [a.canonical, ...(a.aliases || []), ...(a.abbreviations || [])]) {
+      const r = E.resolve(idx, nm); assert.equal(r.kind === 'match' && r.answer.id, a.id, `q${q} "${nm}" -> ${r.kind} ${r.answer ? r.answer.canonical : ''}`);
+    }
+  }
+  const expect = { 24: { Tescos: 'Tesco', Superquinn: 'SuperValu', 'M&S': 'Marks & Spencer Food Hall' }, 30: { Primark: 'Penneys', 'H and M': 'H&M', Nike: 'Nike Unite' },
+    25: { 'Spec Savers': 'Specsavers', 'Plaza Dental': 'The Plaza Dental Practice' }, 26: { Smyths: 'Smyths Toys Superstore', Lego: 'LEGO Store', 'PC World': 'Currys' },
+    27: { Woodies: "Woodie's", 'Home Store and More': 'Home Store + More' }, 28: { 'garda station': 'Blanchardstown Garda Station', 'dole office': 'Intreo Centre Blanchardstown', FCC: 'Fingal County Council Civic Offices' },
+    29: { NAC: 'National Aquatic Centre', Abbotstown: 'Sport Ireland Campus', FAI: 'FAI Headquarters' } };
+  for (const [q, m] of Object.entries(expect)) { const idx = E.buildIndex(accepted, Number(q)); for (const [t, c] of Object.entries(m)) { const r = E.resolve(idx, t); assert.equal(r.kind === 'match' && r.answer.canonical, c, `q${q} "${t}"`); } }
+  store.db.meta.launchDate = addDays(dateKey(Date.now()), -6);       // Day 007 is today
+  const cfg = (await call('GET', '/api/config')).body.today; assert.equal(cfg.day, 7); assert.equal(cfg.status, 'open');
+  const s = (await call('POST', '/api/play/start', { nickname: 'D7' }, 'd7')).body;
+  let last;
+  for (const a of ['Lidl', 'Penneys', 'Specsavers', 'Smyths', 'Woodies', 'Garda Station', 'National Aquatic Centre']) {
+    await call('POST', '/api/play/begin', { playId: s.play.id }, 'd7');
+    last = (await call('POST', '/api/play/answer', { playId: s.play.id, answer: a }, 'd7')).body;
+    assert.equal(last.outcome, 'correct', `${a}: ${JSON.stringify(last).slice(0, 200)}`);
+  }
+  assert.equal(last.play.done, true);
+});
+
+test('a day nobody wrote still opens: automatic 7-question set from the bank, stable and never repeating yesterday', async () => {
+  const D = require('../lib/day001');
+  const { addDays, dateKey } = require('../lib/util');
+  const a = D.autoDay(8, D.DAY7), b = D.autoDay(8, D.DAY7);
+  assert.deepEqual(a, b, 'deterministic'); assert.equal(a.length, 7); assert.equal(new Set(a.map(x => x.q)).size, 7);
+  assert.ok(a.every(x => !D.DAY7.some(y => y.q === x.q)), 'no category from the day before');
+  const { store, call } = setup();
+  store.db.meta.launchDate = addDays(dateKey(Date.now()), -7);       // Day 008: not hand-written
+  const t = (await call('GET', '/api/config')).body.today; assert.equal(t.day, 8); assert.equal(t.status, 'open');
+  const s = (await call('POST', '/api/play/start', { nickname: 'A8' }, 'a8')).body;
+  const st = (await call('POST', '/api/play/begin', { playId: s.play.id }, 'a8')).body;
+  assert.ok(st.play.question && st.play.question.text.startsWith('Name a'));
+  const fresh = setup(); fresh.store.db.meta.launchDate = addDays(dateKey(Date.now()), -4);   // Day 005 (a gap) is today -> also open
+  const t5 = (await fresh.call('GET', '/api/config')).body.today; assert.equal(t5.day, 5); assert.equal(t5.status, 'open');
 });

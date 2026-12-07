@@ -21,7 +21,14 @@ const DAY4 = {
   play: ['playground', 'golf', 'pitch and putt', 'play centre', 'skate park'],
   bridges: ['bridge', 'lock'],
 };
-const KEYS = process.env.DAY4 ? DAY4 : process.env.ROADS ? { roads: ['road', 'avenue', 'drive', 'close', 'grove', 'park', 'lawn', 'court', 'green', 'heights', 'walk', 'view', 'way', 'rise', 'street', 'lane', 'crescent', 'square', 'terrace', 'place', 'hill', 'gardens', 'wood', 'downs', 'dale', 'meadows'] } : {
+const DAY7 = {   // supermarkets, opticians, dentists, pet shops, hardware & furniture were already harvested under shops/health
+  pets: ['vet', 'veterinary', 'dog grooming'],
+  home: ['diy', 'tiles', 'builders merchants'],
+  public: ['garda', 'fire station', 'civic offices', 'courthouse', 'intreo'],
+  venues: ['stadium', 'arena', 'sports campus'],
+  care: ['nursing home', 'care home'],
+};
+const KEYS = process.env.DAY7 ? DAY7 : process.env.DAY4 ? DAY4 : process.env.ROADS ? { roads: ['road', 'avenue', 'drive', 'close', 'grove', 'park', 'lawn', 'court', 'green', 'heights', 'walk', 'view', 'way', 'rise', 'street', 'lane', 'crescent', 'square', 'terrace', 'place', 'hill', 'gardens', 'wood', 'downs', 'dale', 'meadows'] } : {
   pubs: ['pub', 'bar'], worship: ['church', 'place of worship', 'chapel'], hotels: ['hotel', 'guest house', 'hostel'],
   shops: ['supermarket', 'convenience', 'clothes', 'shoe', 'electronics', 'hardware', 'furniture', 'florist', 'off licence', 'butcher', 'bookshop', 'jewellery', 'sports shop', 'toy shop', 'garden centre', 'newsagent', 'post office', 'department store', 'variety store', 'charity shop', 'car dealer', 'pet shop', 'optician'],
   food: ['restaurant', 'cafe', 'fast food', 'takeaway', 'bakery', 'ice cream', 'coffee'],
@@ -36,7 +43,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
     const vb = [b.minLng + c * dLng, b.maxLat - r * dLat, b.minLng + (c + 1) * dLng, b.maxLat - (r + 1) * dLat].map(x => x.toFixed(5)).join(',');
     for (const [cat, words] of Object.entries(KEYS)) for (const w of words) {
-      const key = process.env.DAY4 ? `${cols}x${rows}:${r},${c},${w}` : `${r},${c},${w}`; if (done.has(key)) continue;
+      const key = (process.env.DAY4 || process.env.DAY7) ? `${cols}x${rows}:${r},${c},${w}` : `${r},${c},${w}`; if (done.has(key)) continue;
       const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=40&bounded=1&viewbox=${vb}&q=${encodeURIComponent(w)}`;
       let js; try { const res = await fetch(url, { headers: { 'User-Agent': 'blanion-local-trivia-bank/1.0' }, signal: AbortSignal.timeout(20000) }); if (res.status === 429) { await sleep(30000); continue; } js = await res.json(); } catch (e) { await sleep(5000); continue; }
       for (const e of js) { const k = e.osm_type + e.osm_id; if (!e.name || have.has(k)) continue; have.add(k); added++; out.push({ cat, osm_type: e.osm_type, osm_id: e.osm_id, name: e.name, lat: +e.lat, lon: +e.lon, category: e.category || e.class, type: e.type, address: e.address || {} }); }

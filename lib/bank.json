@@ -1,6 +1,6 @@
 {
- "version": 4,
- "generatedAt": "2026-12-04",
+ "version": 5,
+ "generatedAt": "2026-12-07",
  "attribution": "Coordinates and names © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright; Fingal County Council open data (CC BY 4.0)",
  "areas": {
   "Hollywoodrath": [
@@ -11234,10 +11234,7 @@
    "flag": null,
    "note": null,
    "prior": 0.01,
-   "abbreviations": [
-    "7th Gear Gearbox Repair Ctr",
-    "7GGRC"
-   ]
+   "abbreviations": []
   },
   {
    "id": "b19-1iiwwl7",
@@ -13098,6 +13095,2885 @@
    "flag": "Carries the M50 over the Liffey between Castleknock and Palmerstown; counted for its Castleknock (north) end.",
    "note": null,
    "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-4k0fnn",
+   "q": 24,
+   "canonical": "Tesco",
+   "aliases": [
+    "Tesco Extra",
+    "Tesco Blanchardstown",
+    "Tesco Hartstown",
+    "Tesco Tyrrelstown",
+    "Tescos",
+    "Tesco Roselawn"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38264,
+   "lng": -6.38178,
+   "source": "https://www.openstreetmap.org/way/4491088",
+   "sources": [
+    "https://www.openstreetmap.org/way/4491088"
+   ],
+   "osm": "way/4491088",
+   "flag": null,
+   "note": null,
+   "prior": 0.25,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-191pyoi",
+   "q": 24,
+   "canonical": "Dunnes Stores",
+   "aliases": [
+    "Dunnes",
+    "Dunnes Store",
+    "Dunnes Stores Blanchardstown",
+    "Dunnes Ongar",
+    "Dunnes Stores Ongar"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3938,
+   "lng": -6.39107,
+   "source": "https://www.openstreetmap.org/node/988852242",
+   "sources": [
+    "https://www.openstreetmap.org/node/988852242"
+   ],
+   "osm": "node/988852242",
+   "flag": null,
+   "note": null,
+   "prior": 0.22,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-ykm2y2",
+   "q": 24,
+   "canonical": "Lidl",
+   "aliases": [
+    "Lidl Blanchardstown",
+    "Lidl Castleknock",
+    "Lidl Clonsilla",
+    "Lidls"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39078,
+   "lng": -6.38522,
+   "source": "https://www.openstreetmap.org/way/689670808",
+   "sources": [
+    "https://www.openstreetmap.org/way/689670808"
+   ],
+   "osm": "way/689670808",
+   "flag": null,
+   "note": null,
+   "prior": 0.15,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-ykdofz",
+   "q": 24,
+   "canonical": "Aldi",
+   "aliases": [
+    "Aldi Blanchardstown",
+    "Aldi Ongar",
+    "Aldi Mulhuddart",
+    "Aldis"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39257,
+   "lng": -6.38785,
+   "source": "https://www.openstreetmap.org/way/1124889261",
+   "sources": [
+    "https://www.openstreetmap.org/way/1124889261"
+   ],
+   "osm": "way/1124889261",
+   "flag": null,
+   "note": null,
+   "prior": 0.13,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-1qkebkc",
+   "q": 24,
+   "canonical": "SuperValu",
+   "aliases": [
+    "Super Valu",
+    "SuperValu Blanchardstown",
+    "SuperValu Ongar",
+    "Superquinn",
+    "Super Quinn",
+    "Superquinn Blanchardstown"
+   ],
+   "area": "Blanchardstown Village",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown Village, Dublin 15",
+   "lat": 53.38618,
+   "lng": -6.37881,
+   "source": "https://www.openstreetmap.org/node/249338235",
+   "sources": [
+    "https://www.openstreetmap.org/node/249338235"
+   ],
+   "osm": "node/249338235",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": [
+    "SV"
+   ]
+  },
+  {
+   "id": "b24-sn6bjj",
+   "q": 24,
+   "canonical": "Marks & Spencer Food Hall",
+   "aliases": [
+    "M&S",
+    "Marks and Spencer",
+    "Marks and Spencers",
+    "Marks and Sparks",
+    "M&S Food",
+    "M&S Foodhall",
+    "M&S Food Hall",
+    "Marks"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/marks-and-spencer/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/marks-and-spencer/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "MSFH"
+   ]
+  },
+  {
+   "id": "b24-1v5vu6u",
+   "q": 24,
+   "canonical": "Eurospar",
+   "aliases": [
+    "Euro Spar",
+    "Eurospar Hartstown"
+   ],
+   "area": "Hartstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Hartstown, Dublin 15",
+   "lat": 53.39248,
+   "lng": -6.42028,
+   "source": "https://www.openstreetmap.org/node/765685571",
+   "sources": [
+    "https://www.openstreetmap.org/node/765685571"
+   ],
+   "osm": "node/765685571",
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-ykrmuz",
+   "q": 24,
+   "canonical": "Spar",
+   "aliases": [
+    "Spar Blanchardstown",
+    "Spar Clonsilla",
+    "Spar Castleknock",
+    "Spar Mulhuddart",
+    "Spar Ongar",
+    "Spar Weaver's Row"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39313,
+   "lng": -6.36768,
+   "source": "https://www.openstreetmap.org/node/297812081",
+   "sources": [
+    "https://www.openstreetmap.org/node/297812081"
+   ],
+   "osm": "node/297812081",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-1wb34f6",
+   "q": 24,
+   "canonical": "Centra",
+   "aliases": [
+    "Centra Carpenterstown",
+    "Centra Blanchardstown",
+    "Centra Ongar"
+   ],
+   "area": "Carpenterstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Carpenterstown, Dublin 15",
+   "lat": 53.37793,
+   "lng": -6.37691,
+   "source": "https://www.openstreetmap.org/way/270243788",
+   "sources": [
+    "https://www.openstreetmap.org/way/270243788"
+   ],
+   "osm": "way/270243788",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-1g66r9o",
+   "q": 24,
+   "canonical": "Polonez",
+   "aliases": [
+    "Polonez Polish Food",
+    "Polonez Polish Shop",
+    "Polonez Supermarket"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38551,
+   "lng": -6.39725,
+   "source": "https://www.openstreetmap.org/node/9200238425",
+   "sources": [
+    "https://www.openstreetmap.org/node/9200238425"
+   ],
+   "osm": "node/9200238425",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-1wjerpb",
+   "q": 24,
+   "canonical": "Lituanica",
+   "aliases": [
+    "Lituanica Lithuanian Shop",
+    "Lituanica Supermarket"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38684,
+   "lng": -6.37689,
+   "source": "https://www.openstreetmap.org/node/4743314676",
+   "sources": [
+    "https://www.openstreetmap.org/node/4743314676"
+   ],
+   "osm": "node/4743314676",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b24-vo4nan",
+   "q": 24,
+   "canonical": "Bombay Bazar",
+   "aliases": [
+    "Bombay Bazaar",
+    "Bombay Bazar Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Supermarkets",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38448,
+   "lng": -6.39865,
+   "source": "https://www.openstreetmap.org/node/10039018425",
+   "sources": [
+    "https://www.openstreetmap.org/node/10039018425"
+   ],
+   "osm": "node/10039018425",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-19qkjzb",
+   "q": 30,
+   "canonical": "Penneys",
+   "aliases": [
+    "Primark",
+    "Penneys Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39184,
+   "lng": -6.39033,
+   "source": "https://www.openstreetmap.org/node/956221515",
+   "sources": [
+    "https://www.openstreetmap.org/node/956221515"
+   ],
+   "osm": "node/956221515",
+   "flag": null,
+   "note": null,
+   "prior": 0.25,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-yknjk4",
+   "q": 30,
+   "canonical": "Next",
+   "aliases": [
+    "Next Blanchardstown",
+    "Next Clothing"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38965,
+   "lng": -6.38801,
+   "source": "https://www.openstreetmap.org/way/120720458",
+   "sources": [
+    "https://www.openstreetmap.org/way/120720458"
+   ],
+   "osm": "way/120720458",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-171rd65",
+   "q": 30,
+   "canonical": "H&M",
+   "aliases": [
+    "HM",
+    "Hennes",
+    "Hennes & Mauritz"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/hm/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/hm/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.1,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-ykwos3",
+   "q": 30,
+   "canonical": "Zara",
+   "aliases": [
+    "Zara Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/zara/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/zara/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-ydihyg",
+   "q": 30,
+   "canonical": "River Island",
+   "aliases": [
+    "River Island Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/river-island/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/river-island/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "RI"
+   ]
+  },
+  {
+   "id": "b30-1qhsen6",
+   "q": 30,
+   "canonical": "TK Maxx",
+   "aliases": [
+    "TKMaxx",
+    "TK Max",
+    "T K Maxx"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/tk-maxx/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/tk-maxx/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-by0mke",
+   "q": 30,
+   "canonical": "JD Sports",
+   "aliases": [
+    "JD",
+    "JDs",
+    "JD Sports Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/jd-sports/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/jd-sports/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-byg5dt",
+   "q": 30,
+   "canonical": "Lifestyle Sports",
+   "aliases": [
+    "Lifestyle",
+    "Life Style Sports"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/lifestyle-sports/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/lifestyle-sports/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1jbiie2",
+   "q": 30,
+   "canonical": "Elverys Sports",
+   "aliases": [
+    "Elverys",
+    "Elvery Sports",
+    "Elverys Intersport"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/elverys-sports/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/elverys-sports/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-bu48gh",
+   "q": 30,
+   "canonical": "Nike Unite",
+   "aliases": [
+    "Nike",
+    "Nike Store",
+    "Nike Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/nike-unite/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/nike-unite/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1b3so9p",
+   "q": 30,
+   "canonical": "Footlocker",
+   "aliases": [
+    "Foot Locker",
+    "Footlocker Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/footlocker-2/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/footlocker-2/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-4j98cg",
+   "q": 30,
+   "canonical": "Schuh",
+   "aliases": [
+    "Schuh Blanchardstown",
+    "Shuh"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/schuh/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/schuh/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1gcrpel",
+   "q": 30,
+   "canonical": "Skechers",
+   "aliases": [
+    "Sketchers"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/skechers/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/skechers/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-5m7p92",
+   "q": 30,
+   "canonical": "Pavers",
+   "aliases": [
+    "Pavers Shoes",
+    "Pavers Shoe Shop"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/pavers/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/pavers/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-ykgjrz",
+   "q": 30,
+   "canonical": "Ecco",
+   "aliases": [
+    "Ecco Shoes"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/ecco/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/ecco/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1s5ehgx",
+   "q": 30,
+   "canonical": "Cans Footwear",
+   "aliases": [
+    "Cans",
+    "Cans Shoes"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/cans-footwear/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/cans-footwear/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-ux9e1x",
+   "q": 30,
+   "canonical": "Bershka",
+   "aliases": [
+    "Berska"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/bershka/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/bershka/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-4ezb7b",
+   "q": 30,
+   "canonical": "Mango",
+   "aliases": [
+    "Mango Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/mango/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/mango/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-dz8taz",
+   "q": 30,
+   "canonical": "Hollister",
+   "aliases": [
+    "Hollister Co"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/hollister/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/hollister/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1qd0rrk",
+   "q": 30,
+   "canonical": "Jack and Jones",
+   "aliases": [
+    "Jack n Jones"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/jack-and-jones/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/jack-and-jones/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "J&J"
+   ]
+  },
+  {
+   "id": "b30-amm5qa",
+   "q": 30,
+   "canonical": "Vero Moda",
+   "aliases": [
+    "VeroModa"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/vero-moda/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/vero-moda/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-yktsfl",
+   "q": 30,
+   "canonical": "Vila",
+   "aliases": [
+    "Vila Clothes"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/vila/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/vila/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1x10n0b",
+   "q": 30,
+   "canonical": "Diesel",
+   "aliases": [
+    "Diesel Store"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/diesel/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/diesel/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-zz77it",
+   "q": 30,
+   "canonical": "Calvin Klein",
+   "aliases": [
+    "CK Calvin Klein"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/calvin-klein/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/calvin-klein/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "CK"
+   ]
+  },
+  {
+   "id": "b30-1x46qat",
+   "q": 30,
+   "canonical": "Tommy Hilfiger",
+   "aliases": [
+    "Tommy",
+    "Hilfiger"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/tommy-hilfiger/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/tommy-hilfiger/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-zi6zr3",
+   "q": 30,
+   "canonical": "The North Face",
+   "aliases": [],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/the-north-face/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/the-north-face/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "TNF"
+   ]
+  },
+  {
+   "id": "b30-3fbvcn",
+   "q": 30,
+   "canonical": "53 Degrees North",
+   "aliases": [
+    "53 North",
+    "Fifty Three Degrees North",
+    "53 Degrees"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/53-degrees-north/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/53-degrees-north/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-6aw41r",
+   "q": 30,
+   "canonical": "Regatta Great Outdoors",
+   "aliases": [
+    "Regatta"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/regatta-great-outdoors/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/regatta-great-outdoors/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "RGO"
+   ]
+  },
+  {
+   "id": "b30-1pzb30y",
+   "q": 30,
+   "canonical": "McGuirks Golf",
+   "aliases": [
+    "McGuirks"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/mcguirks-golf/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/mcguirks-golf/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-10zqwul",
+   "q": 30,
+   "canonical": "Carraig Donn",
+   "aliases": [
+    "Carraig Don"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/carraig-donn/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/carraig-donn/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-tzubpx",
+   "q": 30,
+   "canonical": "Best Menswear",
+   "aliases": [
+    "Best Mens Wear",
+    "Best Menswear Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/best-menswear/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/best-menswear/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-4yey4q",
+   "q": 30,
+   "canonical": "Diffney",
+   "aliases": [
+    "Diffneys"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/diffney/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/diffney/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1dh3wff",
+   "q": 30,
+   "canonical": "Dylan Oaks",
+   "aliases": [
+    "Dylan Oakes"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/dylan-oaks/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/dylan-oaks/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1wlpssd",
+   "q": 30,
+   "canonical": "Hobbs London",
+   "aliases": [
+    "Hobbs"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/hobbs-london/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/hobbs-london/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1pitp9j",
+   "q": 30,
+   "canonical": "Phase Eight",
+   "aliases": [
+    "Phase 8"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/phase-eight/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/phase-eight/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-3773zh",
+   "q": 30,
+   "canonical": "BT2",
+   "aliases": [
+    "BT 2",
+    "Brown Thomas 2"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/bt2/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/bt2/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-191pyoi",
+   "q": 30,
+   "canonical": "Dunnes Stores",
+   "aliases": [
+    "Dunnes",
+    "Dunnes Store"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/dunnes-stores/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/dunnes-stores/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b30-1kqbhae",
+   "q": 30,
+   "canonical": "Marks & Spencer",
+   "aliases": [
+    "M&S",
+    "Marks and Spencers",
+    "Marks and Sparks"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Fashion & Footwear",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/marks-and-spencer/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/marks-and-spencer/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b25-31pvac",
+   "q": 25,
+   "canonical": "Specsavers",
+   "aliases": [
+    "Spec Savers",
+    "Specsavers Blanchardstown",
+    "Specsavers Opticians"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/specsavers/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/specsavers/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.3,
+   "abbreviations": []
+  },
+  {
+   "id": "b25-uwzrjb",
+   "q": 25,
+   "canonical": "Vision Express",
+   "aliases": [
+    "Vision Express Blanchardstown",
+    "Vision Express Opticians"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/vision-express/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/vision-express/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": []
+  },
+  {
+   "id": "b25-44q8zy",
+   "q": 25,
+   "canonical": "Mairead O'Leary Opticians",
+   "aliases": [
+    "Mairead O'Leary"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/mairead-oleary/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/mairead-oleary/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "MOO"
+   ]
+  },
+  {
+   "id": "b25-1u8p2q6",
+   "q": 25,
+   "canonical": "The Optician Castleknock",
+   "aliases": [
+    "The Optician",
+    "Castleknock Optician",
+    "Castleknock Opticians"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Dentists & Opticians",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37258,
+   "lng": -6.3609,
+   "source": "https://www.openstreetmap.org/node/9927412453",
+   "sources": [
+    "https://www.openstreetmap.org/node/9927412453"
+   ],
+   "osm": "node/9927412453",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b25-kizc2x",
+   "q": 25,
+   "canonical": "Blanchardstown Centre Dental Surgery",
+   "aliases": [
+    "Blanchardstown Centre Dental",
+    "Blanch Centre Dentist",
+    "Dental Surgery Blanchardstown Centre"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://www.goldenpages.ie/blanchardstown-centre-dental-surgery-dublin-D15/",
+   "sources": [
+    "https://www.goldenpages.ie/blanchardstown-centre-dental-surgery-dublin-D15/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": [
+    "Blanchardstown Ctr Dental Surgery",
+    "BCDS"
+   ]
+  },
+  {
+   "id": "b25-1rbiu5o",
+   "q": 25,
+   "canonical": "Village Dental Practice",
+   "aliases": [
+    "Village Dental",
+    "Village Dentist",
+    "Blanchardstown Village Dental"
+   ],
+   "area": "Blanchardstown Village",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown Village, Dublin 15",
+   "lat": 53.3877,
+   "lng": -6.3769,
+   "source": "https://www.whatclinic.com/dentists/ireland/county-dublin/blanchardstown/village-dental-practice",
+   "sources": [
+    "https://www.whatclinic.com/dentists/ireland/county-dublin/blanchardstown/village-dental-practice"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "VDP"
+   ]
+  },
+  {
+   "id": "b25-s5apgg",
+   "q": 25,
+   "canonical": "The Plaza Dental Practice",
+   "aliases": [
+    "Plaza Dental"
+   ],
+   "area": "Blanchardstown Village",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown Village, Dublin 15",
+   "lat": 53.3877,
+   "lng": -6.3769,
+   "source": "https://www.whatclinic.com/dentists/ireland/county-dublin/blanchardstown/the-plaza-dental-practice",
+   "sources": [
+    "https://www.whatclinic.com/dentists/ireland/county-dublin/blanchardstown/the-plaza-dental-practice"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "PDP"
+   ]
+  },
+  {
+   "id": "b25-ejpoh0",
+   "q": 25,
+   "canonical": "Smiles Dental Blanchardstown",
+   "aliases": [
+    "Smiles Dental",
+    "Smiles",
+    "Smiles Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3921,
+   "lng": -6.377,
+   "source": "https://www.smiles.ie/book-now/dublin-15-blanchardstown",
+   "sources": [
+    "https://www.smiles.ie/book-now/dublin-15-blanchardstown"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "SDB"
+   ]
+  },
+  {
+   "id": "b25-1jb87wd",
+   "q": 25,
+   "canonical": "Loomes Dental Surgery",
+   "aliases": [
+    "Loomes Dental",
+    "Adrian Loomes",
+    "Adrian M Loomes",
+    "Loomes Dentist"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38441,
+   "lng": -6.38865,
+   "source": "https://www.openstreetmap.org/way/96596715",
+   "sources": [
+    "https://www.openstreetmap.org/way/96596715"
+   ],
+   "osm": "way/96596715",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "LDS"
+   ]
+  },
+  {
+   "id": "b25-1vcv5a",
+   "q": 25,
+   "canonical": "Blanchardstown Denture Studio",
+   "aliases": [
+    "Denture Studio",
+    "Blanchardstown Dentures"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3921,
+   "lng": -6.377,
+   "source": "https://whatclinic.com/dentists/ireland/county-dublin/blanchardstown/blanchardstown-denture-studio",
+   "sources": [
+    "https://whatclinic.com/dentists/ireland/county-dublin/blanchardstown/blanchardstown-denture-studio"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "BDS"
+   ]
+  },
+  {
+   "id": "b25-1kzxkle",
+   "q": 25,
+   "canonical": "Giles Baily Dental",
+   "aliases": [
+    "Giles Baily",
+    "Giles Bailey",
+    "Giles Bailey Dental"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Dentists & Opticians",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38215,
+   "lng": -6.38168,
+   "source": "https://www.openstreetmap.org/way/627743284",
+   "sources": [
+    "https://www.openstreetmap.org/way/627743284"
+   ],
+   "osm": "way/627743284",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "GBD"
+   ]
+  },
+  {
+   "id": "b25-13vysca",
+   "q": 25,
+   "canonical": "Castleknock Dental Practice",
+   "aliases": [
+    "Castleknock Dental",
+    "Castleknock Dentist"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Dentists & Opticians",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37353,
+   "lng": -6.36271,
+   "source": "https://www.openstreetmap.org/way/655449930",
+   "sources": [
+    "https://www.openstreetmap.org/way/655449930"
+   ],
+   "osm": "way/655449930",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "CDP"
+   ]
+  },
+  {
+   "id": "b25-ur1rw3",
+   "q": 25,
+   "canonical": "Dental House Castleknock",
+   "aliases": [
+    "Dental House",
+    "Dental House Castleknock Orthodontics",
+    "Dental House Castleknock Orthodontics & Implant Care"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Dentists & Opticians",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.37276,
+   "lng": -6.36089,
+   "source": "https://www.openstreetmap.org/node/9010715785",
+   "sources": [
+    "https://www.openstreetmap.org/node/9010715785"
+   ],
+   "osm": "node/9010715785",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "DHC"
+   ]
+  },
+  {
+   "id": "b25-1gwskzh",
+   "q": 25,
+   "canonical": "Byrne Dental",
+   "aliases": [
+    "Byrne Dental Castleknock",
+    "Byrnes Dental"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3727,
+   "lng": -6.364,
+   "source": "https://www.whatclinic.com/dentists/ireland/county-dublin/blanchardstown/byrne-dental",
+   "sources": [
+    "https://www.whatclinic.com/dentists/ireland/county-dublin/blanchardstown/byrne-dental"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b25-4o20t2",
+   "q": 25,
+   "canonical": "Pearls Dental Clinic",
+   "aliases": [
+    "Pearls Dental",
+    "Pearls Dental Castleknock",
+    "Pearls"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3727,
+   "lng": -6.364,
+   "source": "https://whatclinic.com/dentists/ireland/county-dublin/castleknock/pearls-dental-clinic-castleknock",
+   "sources": [
+    "https://whatclinic.com/dentists/ireland/county-dublin/castleknock/pearls-dental-clinic-castleknock"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "PDC"
+   ]
+  },
+  {
+   "id": "b25-m4ellx",
+   "q": 25,
+   "canonical": "Mooney Dental Surgery",
+   "aliases": [
+    "Mooney Dental",
+    "Mooneys Dental"
+   ],
+   "area": "Clonsilla",
+   "areaBasis": "web-listing",
+   "category": "Dentists & Opticians",
+   "location": "Clonsilla, Dublin 15",
+   "lat": 53.3858,
+   "lng": -6.4167,
+   "source": "https://www.goldenpages.ie/dentist/dublin-15-dublin/",
+   "sources": [
+    "https://www.goldenpages.ie/dentist/dublin-15-dublin/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "MDS"
+   ]
+  },
+  {
+   "id": "b26-1r4b8c8",
+   "q": 26,
+   "canonical": "Smyths Toys Superstore",
+   "aliases": [
+    "Smyths",
+    "Smyths Toys",
+    "Smyths Toy Store",
+    "Smyths Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/smyths-toys-superstore/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/smyths-toys-superstore/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.25,
+   "abbreviations": [
+    "STS"
+   ]
+  },
+  {
+   "id": "b26-18qowt5",
+   "q": 26,
+   "canonical": "LEGO Store",
+   "aliases": [
+    "Lego",
+    "Lego Shop"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/lego-store/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/lego-store/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1e5h0q5",
+   "q": 26,
+   "canonical": "Build-A-Bear Workshop",
+   "aliases": [
+    "Build A Bear"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/build-a-bear/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/build-a-bear/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "BAB"
+   ]
+  },
+  {
+   "id": "b26-49c33v",
+   "q": 26,
+   "canonical": "Eason",
+   "aliases": [
+    "Easons",
+    "Eason Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/eason/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/eason/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-17uwfm5",
+   "q": 26,
+   "canonical": "Smiggle",
+   "aliases": [
+    "Smiggles"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/smiggle/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/smiggle/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-17i5k2x",
+   "q": 26,
+   "canonical": "Flying Tiger",
+   "aliases": [
+    "Flying Tiger Copenhagen",
+    "Tiger"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/flying-tiger/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/flying-tiger/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-jqf9hv",
+   "q": 26,
+   "canonical": "Art & Hobby",
+   "aliases": [
+    "Art & Hobby Shop"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/art-hobby/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/art-hobby/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-7dvky5",
+   "q": 26,
+   "canonical": "Gadget Geek",
+   "aliases": [
+    "Gadget Geeks"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/gadget-geek/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/gadget-geek/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-fztd6f",
+   "q": 26,
+   "canonical": "Card Factory",
+   "aliases": [
+    "Cardfactory"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/cardfactory/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/cardfactory/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1ccmvec",
+   "q": 26,
+   "canonical": "Golden Discs",
+   "aliases": [
+    "Golden Disc",
+    "Golden Discs Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/golden-discs/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/golden-discs/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1r4rxce",
+   "q": 26,
+   "canonical": "Waltons Music",
+   "aliases": [
+    "Waltons"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/waltons-music/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/waltons-music/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1wmguul",
+   "q": 26,
+   "canonical": "Currys",
+   "aliases": [
+    "Currys PC World",
+    "PC World",
+    "Currys Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/currys/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/currys/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1hb7tj3",
+   "q": 26,
+   "canonical": "Harvey Norman",
+   "aliases": [
+    "Harvey Normans",
+    "Harvey Norman Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39545,
+   "lng": -6.3936,
+   "source": "https://www.openstreetmap.org/way/1264491357",
+   "sources": [
+    "https://www.openstreetmap.org/way/1264491357"
+   ],
+   "osm": "way/1264491357",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-r7hfad",
+   "q": 26,
+   "canonical": "Dominic Smith Electrical",
+   "aliases": [
+    "Dominic Smith",
+    "Dominic Smiths"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/dominic-smith-electrical/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/dominic-smith-electrical/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": [
+    "DSE"
+   ]
+  },
+  {
+   "id": "b26-4k2q1p",
+   "q": 26,
+   "canonical": "Three",
+   "aliases": [
+    "Three Store",
+    "Three Mobile",
+    "3 Store",
+    "3 Mobile"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/three-store/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/three-store/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1dmx193",
+   "q": 26,
+   "canonical": "Vodafone",
+   "aliases": [
+    "Vodafone Store",
+    "Vodafone Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/vodafone/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/vodafone/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-37769x",
+   "q": 26,
+   "canonical": "Eir",
+   "aliases": [
+    "Eir Store",
+    "Eircom"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/eir/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/eir/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-377i3g",
+   "q": 26,
+   "canonical": "Sky",
+   "aliases": [
+    "Sky Store",
+    "Sky Ireland"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/sky/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/sky/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-ui3uax",
+   "q": 26,
+   "canonical": "Pair Mobile",
+   "aliases": [
+    "Pair"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/pair-mobile/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/pair-mobile/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b26-1tvf8rt",
+   "q": 26,
+   "canonical": "Apples and Berries",
+   "aliases": [],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Toys & Tech",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/apples-and-berries/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/apples-and-berries/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-1no6spr",
+   "q": 27,
+   "canonical": "Woodie's",
+   "aliases": [
+    "Woodies DIY",
+    "Woodie's Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.396,
+   "lng": -6.3929,
+   "source": "https://www.openstreetmap.org/way/4482130",
+   "sources": [
+    "https://www.openstreetmap.org/way/4482130"
+   ],
+   "osm": "way/4482130",
+   "flag": null,
+   "note": null,
+   "prior": 0.3,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-1hb7tj3",
+   "q": 27,
+   "canonical": "Harvey Norman",
+   "aliases": [
+    "Harvey Normans",
+    "Harvey Norman Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39545,
+   "lng": -6.3936,
+   "source": "https://www.openstreetmap.org/way/1264491357",
+   "sources": [
+    "https://www.openstreetmap.org/way/1264491357"
+   ],
+   "osm": "way/1264491357",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-1x9o9qi",
+   "q": 27,
+   "canonical": "Dunelm",
+   "aliases": [
+    "Dunelm Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/dunelm/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/dunelm/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-3775cy",
+   "q": 27,
+   "canonical": "DFS",
+   "aliases": [
+    "DFS Sofas",
+    "DFS Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39399,
+   "lng": -6.38698,
+   "source": "https://www.openstreetmap.org/way/1258902573",
+   "sources": [
+    "https://www.openstreetmap.org/way/1258902573"
+   ],
+   "osm": "way/1258902573",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-1c3wmfl",
+   "q": 27,
+   "canonical": "EZ Living Furniture",
+   "aliases": [
+    "EZ Living",
+    "Easy Living",
+    "EZ Living Interiors"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39441,
+   "lng": -6.38754,
+   "source": "https://www.openstreetmap.org/way/4482122",
+   "sources": [
+    "https://www.openstreetmap.org/way/4482122"
+   ],
+   "osm": "way/4482122",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "ELF"
+   ]
+  },
+  {
+   "id": "b27-ykkxba",
+   "q": 27,
+   "canonical": "JYSK",
+   "aliases": [
+    "Jysk Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39538,
+   "lng": -6.39144,
+   "source": "https://www.openstreetmap.org/way/1264189606",
+   "sources": [
+    "https://www.openstreetmap.org/way/1264189606"
+   ],
+   "osm": "way/1264189606",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-19v24mm",
+   "q": 27,
+   "canonical": "Home Store + More",
+   "aliases": [
+    "Home Store & More",
+    "Homestore and More",
+    "Homestore"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/home-store-more/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/home-store-more/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-osmxnd",
+   "q": 27,
+   "canonical": "Natuzzi Editions",
+   "aliases": [
+    "Natuzzi"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.39465,
+   "lng": -6.38805,
+   "source": "https://www.openstreetmap.org/way/1258902570",
+   "sources": [
+    "https://www.openstreetmap.org/way/1258902570"
+   ],
+   "osm": "way/1258902570",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-9nyz1d",
+   "q": 27,
+   "canonical": "Des Kelly Interiors",
+   "aliases": [
+    "Des Kelly",
+    "Des Kelly Carpets",
+    "Des Kellys"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3903,
+   "lng": -6.3864,
+   "source": "https://www.openstreetmap.org/way/689670813",
+   "sources": [
+    "https://www.openstreetmap.org/way/689670813"
+   ],
+   "osm": "way/689670813",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "DKI"
+   ]
+  },
+  {
+   "id": "b27-jm5xby",
+   "q": 27,
+   "canonical": "Hickey's Home Focus",
+   "aliases": [
+    "Home Focus at Hickey's",
+    "Home Focus"
+   ],
+   "area": "Mulhuddart",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Mulhuddart, Dublin 15",
+   "lat": 53.39478,
+   "lng": -6.38826,
+   "source": "https://www.openstreetmap.org/way/1258902574",
+   "sources": [
+    "https://www.openstreetmap.org/way/1258902574"
+   ],
+   "osm": "way/1258902574",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "HHF"
+   ]
+  },
+  {
+   "id": "b27-1x7cznl",
+   "q": 27,
+   "canonical": "Dreams",
+   "aliases": [
+    "Dreams Beds",
+    "Sofatime",
+    "Dreams Sofatime"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39127,
+   "lng": -6.38524,
+   "source": "https://www.openstreetmap.org/way/14511390",
+   "sources": [
+    "https://www.openstreetmap.org/way/14511390"
+   ],
+   "osm": "way/14511390",
+   "flag": null,
+   "note": null,
+   "prior": 0.01,
+   "abbreviations": []
+  },
+  {
+   "id": "b27-19okhmg",
+   "q": 27,
+   "canonical": "Halfords",
+   "aliases": [
+    "Halfords Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Home & Garden",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39285,
+   "lng": -6.38954,
+   "source": "https://blanchardstowncentre.ie/store-directory/halfords/",
+   "sources": [
+    "https://blanchardstowncentre.ie/store-directory/halfords/"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": []
+  },
+  {
+   "id": "b28-begdeo",
+   "q": 28,
+   "canonical": "Blanchardstown Garda Station",
+   "aliases": [
+    "Blanchardstown Gardaí",
+    "Blanch Garda Station",
+    "Garda Station",
+    "Blanchardstown Police Station",
+    "Garda Station Blanchardstown"
+   ],
+   "area": "Blanchardstown Village",
+   "areaBasis": "osm",
+   "category": "Public Services",
+   "location": "Blanchardstown Village, Dublin 15",
+   "lat": 53.3899,
+   "lng": -6.38086,
+   "source": "https://www.openstreetmap.org/way/73647229",
+   "sources": [
+    "https://www.openstreetmap.org/way/73647229"
+   ],
+   "osm": "way/73647229",
+   "flag": null,
+   "note": null,
+   "prior": 0.35,
+   "abbreviations": [
+    "Blanchardstown Garda Stn",
+    "Blanchardstown Garda",
+    "BGS",
+    "BG Stn"
+   ]
+  },
+  {
+   "id": "b28-1gufatj",
+   "q": 28,
+   "canonical": "Blanchardstown Fire Station",
+   "aliases": [
+    "Fire Station",
+    "Dublin Fire Brigade Blanchardstown",
+    "DFB Blanchardstown",
+    "Blanch Fire Station",
+    "Number 9 Station",
+    "Snugborough Road Fire Station"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Public Services",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.38467,
+   "lng": -6.39612,
+   "source": "https://www.openstreetmap.org/way/28039924",
+   "sources": [
+    "https://www.openstreetmap.org/way/28039924"
+   ],
+   "osm": "way/28039924",
+   "flag": null,
+   "note": null,
+   "prior": 0.2,
+   "abbreviations": [
+    "Blanchardstown Fire Stn",
+    "Blanchardstown Fire",
+    "BFS",
+    "BF Stn"
+   ]
+  },
+  {
+   "id": "b28-3du5w2",
+   "q": 28,
+   "canonical": "Fingal County Council Civic Offices",
+   "aliases": [
+    "Civic Offices",
+    "Blanchardstown Civic Offices",
+    "Fingal County Council",
+    "Fingal Civic Offices",
+    "Civic Centre",
+    "Blanchardstown Civic Centre",
+    "County Council Offices",
+    "Fingal County Council Blanchardstown"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Public Services",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39091,
+   "lng": -6.39343,
+   "source": "https://www.openstreetmap.org/way/1134767304",
+   "sources": [
+    "https://www.openstreetmap.org/way/1134767304"
+   ],
+   "osm": "way/1134767304",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": [
+    "FCC",
+    "FCCCO"
+   ]
+  },
+  {
+   "id": "b28-1tkvwkw",
+   "q": 28,
+   "canonical": "Blanchardstown Courthouse",
+   "aliases": [
+    "Blanchardstown District Court",
+    "Blanchardstown Court",
+    "Courthouse",
+    "District Court",
+    "Blanch Court"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Public Services",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3912,
+   "lng": -6.39393,
+   "source": "https://www.openstreetmap.org/node/6323727873",
+   "sources": [
+    "https://www.openstreetmap.org/node/6323727873"
+   ],
+   "osm": "node/6323727873",
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": []
+  },
+  {
+   "id": "b28-ezdbw1",
+   "q": 28,
+   "canonical": "Intreo Centre Blanchardstown",
+   "aliases": [
+    "Intreo",
+    "Intreo Blanchardstown",
+    "Blanchardstown Intreo",
+    "Social Welfare Office",
+    "Blanchardstown Social Welfare Office",
+    "Dole Office",
+    "Westend House"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Public Services",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39119,
+   "lng": -6.38448,
+   "source": "https://www.openstreetmap.org/node/2774738021",
+   "sources": [
+    "https://www.openstreetmap.org/node/2774738021"
+   ],
+   "osm": "node/2774738021",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": [
+    "Intreo Ctr Blanchardstown",
+    "ICB"
+   ]
+  },
+  {
+   "id": "b28-16r10un",
+   "q": 28,
+   "canonical": "Blanchardstown Citizens Information Centre",
+   "aliases": [
+    "Citizens Information",
+    "Citizens Information Centre",
+    "Blanchardstown CIC",
+    "D15 Citizens Information"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Public Services",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.3912,
+   "lng": -6.3845,
+   "source": "https://www.housingagency.ie/housing-information/homeless-services/homeless-directory/services/blanchardstown-citizens",
+   "sources": [
+    "https://www.housingagency.ie/housing-information/homeless-services/homeless-directory/services/blanchardstown-citizens"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "CIC",
+    "Blanchardstown Citizens Information Ctr",
+    "BCIC"
+   ]
+  },
+  {
+   "id": "b28-12hxt3o",
+   "q": 28,
+   "canonical": "Blanchardstown Library",
+   "aliases": [
+    "Blanchardstown Public Library",
+    "Blanch Library",
+    "The Library"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Public Services",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39076,
+   "lng": -6.39113,
+   "source": "https://data.fingal.ie/datasets/4622511a2b1946cea59afd4a8427f03f_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/4622511a2b1946cea59afd4a8427f03f_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.06,
+   "abbreviations": [
+    "Blanchardstown Lib"
+   ]
+  },
+  {
+   "id": "b28-1xie9f5",
+   "q": 28,
+   "canonical": "Blanchardstown Post Office",
+   "aliases": [
+    "Post Office",
+    "Blanchardstown Village Post Office",
+    "An Post Blanchardstown"
+   ],
+   "area": "Blanchardstown Village",
+   "areaBasis": "osm",
+   "category": "Public Services",
+   "location": "Blanchardstown Village, Dublin 15",
+   "lat": 53.38663,
+   "lng": -6.37826,
+   "source": "https://www.openstreetmap.org/node/70828975",
+   "sources": [
+    "https://www.openstreetmap.org/node/70828975"
+   ],
+   "osm": "node/70828975",
+   "flag": null,
+   "note": null,
+   "prior": 0.05,
+   "abbreviations": [
+    "Blanchardstown PO",
+    "BPO"
+   ]
+  },
+  {
+   "id": "b29-1v41jad",
+   "q": 29,
+   "canonical": "Sport Ireland Campus",
+   "aliases": [
+    "National Sports Campus",
+    "Sports Campus Ireland",
+    "Abbotstown",
+    "Abbotstown Sports Campus",
+    "The Sports Campus",
+    "Sport Ireland National Sports Campus"
+   ],
+   "area": "Abbotstown",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Abbotstown, Dublin 15",
+   "lat": 53.39659,
+   "lng": -6.36153,
+   "source": "https://www.openstreetmap.org/way/66609016",
+   "sources": [
+    "https://www.openstreetmap.org/way/66609016"
+   ],
+   "osm": "way/66609016",
+   "flag": null,
+   "note": null,
+   "prior": 0.25,
+   "abbreviations": [
+    "SIC"
+   ]
+  },
+  {
+   "id": "b29-gpimuc",
+   "q": 29,
+   "canonical": "National Aquatic Centre",
+   "aliases": [
+    "NAC",
+    "Aquatic Centre",
+    "Sport Ireland National Aquatic Centre",
+    "National Aquatic Centre Blanchardstown"
+   ],
+   "area": "Abbotstown",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Abbotstown, Dublin 15",
+   "lat": 53.39637,
+   "lng": -6.37021,
+   "source": "https://www.openstreetmap.org/way/293124547",
+   "sources": [
+    "https://www.openstreetmap.org/way/293124547"
+   ],
+   "osm": "way/293124547",
+   "flag": null,
+   "note": null,
+   "prior": 0.25,
+   "abbreviations": [
+    "National Aquatic Ctr"
+   ]
+  },
+  {
+   "id": "b29-13c2mq5",
+   "q": 29,
+   "canonical": "National Indoor Arena",
+   "aliases": [
+    "Sport Ireland National Indoor Arena",
+    "Indoor Arena"
+   ],
+   "area": "Abbotstown",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Abbotstown, Dublin 15",
+   "lat": 53.39862,
+   "lng": -6.35948,
+   "source": "https://www.openstreetmap.org/way/651690893",
+   "sources": [
+    "https://www.openstreetmap.org/way/651690893"
+   ],
+   "osm": "way/651690893",
+   "flag": null,
+   "note": null,
+   "prior": 0.12,
+   "abbreviations": [
+    "NIA"
+   ]
+  },
+  {
+   "id": "b29-g3mw9n",
+   "q": 29,
+   "canonical": "National Horse Sport Arena",
+   "aliases": [
+    "Horse Sport Arena",
+    "National Equestrian Arena",
+    "National Horse Sport Arena Abbotstown"
+   ],
+   "area": "Abbotstown",
+   "areaBasis": "web-listing+venue",
+   "category": "Sports Venues",
+   "location": "Abbotstown, Dublin 15",
+   "lat": 53.3966,
+   "lng": -6.3615,
+   "source": "https://en.wikipedia.org/wiki/National_Sports_Campus",
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_Sports_Campus"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.03,
+   "abbreviations": [
+    "NHSA"
+   ]
+  },
+  {
+   "id": "b29-17nfdsu",
+   "q": 29,
+   "canonical": "FAI Headquarters",
+   "aliases": [
+    "Football Association of Ireland",
+    "FAI",
+    "FAI HQ",
+    "FAI National Training Centre",
+    "FAI Abbotstown",
+    "FAI National Training Centre Abbotstown"
+   ],
+   "area": "Abbotstown",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Abbotstown, Dublin 15",
+   "lat": 53.3954,
+   "lng": -6.3555,
+   "source": "https://www.openstreetmap.org/relation/3049171",
+   "sources": [
+    "https://www.openstreetmap.org/relation/3049171"
+   ],
+   "osm": "relation/3049171",
+   "flag": null,
+   "note": null,
+   "prior": 0.08,
+   "abbreviations": []
+  },
+  {
+   "id": "b29-1sayxg5",
+   "q": 29,
+   "canonical": "GAA National Games Development Centre",
+   "aliases": [
+    "GAA National Games Centre",
+    "National Games Development Centre",
+    "GAA Centre Abbotstown",
+    "GAA Abbotstown"
+   ],
+   "area": "Abbotstown",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Abbotstown, Dublin 15",
+   "lat": 53.39797,
+   "lng": -6.36815,
+   "source": "https://www.openstreetmap.org/way/590500660",
+   "sources": [
+    "https://www.openstreetmap.org/way/590500660"
+   ],
+   "osm": "way/590500660",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": [
+    "NGDC",
+    "GAA National Games Development Ctr",
+    "GNGDC"
+   ]
+  },
+  {
+   "id": "b29-1t7e2al",
+   "q": 29,
+   "canonical": "Russell Park",
+   "aliases": [
+    "Russell Park Castleknock"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3763,
+   "lng": -6.3521,
+   "source": "https://www.openstreetmap.org/way/146980119",
+   "sources": [
+    "https://www.openstreetmap.org/way/146980119"
+   ],
+   "osm": "way/146980119",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Russell Pk"
+   ]
+  },
+  {
+   "id": "b29-1yxymwa",
+   "q": 29,
+   "canonical": "Somerton Park",
+   "aliases": [
+    "Somerton"
+   ],
+   "area": "Castleknock",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Castleknock, Dublin 15",
+   "lat": 53.3647,
+   "lng": -6.3867,
+   "source": "https://www.openstreetmap.org/way/273359546",
+   "sources": [
+    "https://www.openstreetmap.org/way/273359546"
+   ],
+   "osm": "way/273359546",
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Somerton Pk"
+   ]
+  },
+  {
+   "id": "b29-ohzbr2",
+   "q": 29,
+   "canonical": "Coolmine Sports Complex",
+   "aliases": [
+    "Coolmine Sports Centre",
+    "Coolmine Leisure Centre"
+   ],
+   "area": "Coolmine",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Coolmine, Dublin 15",
+   "lat": 53.3871,
+   "lng": -6.3956,
+   "source": "https://www.openstreetmap.org/node/1954721688",
+   "sources": [
+    "https://www.openstreetmap.org/node/1954721688"
+   ],
+   "osm": "node/1954721688",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
+   "abbreviations": []
+  },
+  {
+   "id": "b29-16iwe3e",
+   "q": 29,
+   "canonical": "Corduff Sports Centre",
+   "aliases": [
+    "Corduff Sports Hall"
+   ],
+   "area": "Corduff",
+   "areaBasis": "fingal-open-data",
+   "category": "Sports Venues",
+   "location": "Corduff, Dublin 15",
+   "lat": 53.39968,
+   "lng": -6.37744,
+   "source": "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0",
+   "sources": [
+    "https://data.fingal.ie/datasets/ee0d534ff3cd4a7187fc5bc7699dc8e6_0"
+   ],
+   "flag": null,
+   "note": null,
+   "prior": 0.02,
+   "abbreviations": [
+    "Corduff Sports Ctr"
+   ]
+  },
+  {
+   "id": "b29-xytb0x",
+   "q": 29,
+   "canonical": "Leisureplex Blanchardstown",
+   "aliases": [
+    "Leisureplex",
+    "Leisure Plex",
+    "Leisureplex Bowling"
+   ],
+   "area": "Blanchardstown",
+   "areaBasis": "osm",
+   "category": "Sports Venues",
+   "location": "Blanchardstown, Dublin 15",
+   "lat": 53.39159,
+   "lng": -6.39252,
+   "source": "https://www.openstreetmap.org/node/676841921",
+   "sources": [
+    "https://www.openstreetmap.org/node/676841921"
+   ],
+   "osm": "node/676841921",
+   "flag": null,
+   "note": null,
+   "prior": 0.04,
    "abbreviations": []
   }
  ],

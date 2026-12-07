@@ -23,7 +23,7 @@ const { abbreviationsFor, resolveCollisions } = require('../lib/abbrev');
 const ExtraBank = require('./bank-extra');
 
 const raw = JSON.parse(fs.readFileSync(path.join(__dirname, 'osm-raw', 'nominatim.json'), 'utf8'));
-const GENERATED = '2026-12-04';
+const GENERATED = '2026-12-07';
 const QCAT = Object.fromEntries(D.ALL_QUESTIONS.map(q => [q.n, q.category]));
 const osmUrl = e => `https://www.openstreetmap.org/${e.osm_type}/${e.osm_id}`;
 
@@ -208,7 +208,7 @@ const extraAnswers = extraBuilt.answers.map(a => ({
 }));
 // --- Day 004 categories (q17-q23): curated list pinned to OSM / Fingal open data / public listings (scripts/bank-day4.js)
 const knownAreas = Object.fromEntries(newAnswers.map(a => [a.area, [a.lat, a.lng]]));
-const day4Built = require('./bank-day4').build(knownAreas);
+const day4Built = [...require('./bank-day4').build(knownAreas), ...require('./bank-day7').build(knownAreas)];   // Day 004 (q17-23) + Day 007 (q24-30)
 const day4Answers = day4Built.map(a => ({
   id: `b${a.q}-${hash(norm(a.canonical))}`, q: a.q, canonical: a.canonical, aliases: [...a.aliases], area: a.area, areaBasis: a.basis, category: QCAT[a.q],
   location: `${a.area}, Dublin 15`, lat: a.lat, lng: a.lng, source: a.source, sources: [a.source], ...(a.osm ? { osm: a.osm } : {}), flag: a.flag, note: null, prior: a.prior,
@@ -259,7 +259,7 @@ const PLACE_NAMES = new Set([...D.COVERAGE.core, ...D.COVERAGE.extended, ...Obje
 const LONE = new Set(['community', 'family', 'youth', 'centre', 'park', 'playground', 'library', 'post', 'credit', 'bank', 'golf', 'creche', 'montessori']);
 for (const it of bankItems) {
   if (!(it.q >= 17 || / post office$/i.test(it.canonical))) continue;
-  it.abbreviations = it.abbreviations.filter(x => !PLACE_NAMES.has(norm(x)) && !/(&|\band)\s*$/i.test(x) && !LONE.has(norm(x)));
+  it.abbreviations = it.abbreviations.filter(x => !PLACE_NAMES.has(norm(x)) && !/(&|\band)\s*$/i.test(x) && !LONE.has(norm(x)) && !/\+|^\d|[A-Za-z]and[A-Z]/.test(x));
 }
 resolveCollisions(seedAnswers.concat(bankItems));
 let abbrCount = 0;
@@ -274,7 +274,7 @@ for (const a of bankAnswers) if (!D.CENTROIDS[a.area] && !areas[a.area]) areas[a
 for (const a of bankAnswers) if (a.lat < D.COVERAGE.bbox.minLat || a.lat > D.COVERAGE.bbox.maxLat || a.lng < D.COVERAGE.bbox.minLng || a.lng > D.COVERAGE.bbox.maxLng) throw new Error(`Outside box: ${a.canonical}`);
 
 const bank = {
-  version: 4, generatedAt: GENERATED,   // bump whenever answers are added: live stores only re-sync when this goes up
+  version: 5, generatedAt: GENERATED,   // bump whenever answers are added: live stores only re-sync when this goes up
   attribution: 'Coordinates and names \u00A9 OpenStreetMap contributors, ODbL 1.0 \u2014 https://www.openstreetmap.org/copyright; Fingal County Council open data (CC BY 4.0)',
   areas, answers: bankAnswers, enrich,
 };

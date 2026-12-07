@@ -76,6 +76,18 @@ suffixes: CU, PO, FRC, P&P, ELC...) plus hand-written ones (BOI, PTSB, CK, CGC, 
 and lone generic words are filtered out. A test checks that every name, alias and abbreviation of every Day 004 answer resolves to
 exactly that answer.
 
+## Day 007 and automatic days
+
+Day 007 (`DAY7`) asks seven more new categories, also added to Endless Dive: supermarkets (q24), fashion & footwear (q30),
+dentists & opticians (q25), toys, music, phone & tech shops (q26), home & garden (q27), public services (q28) and sports venues (q29).
+The 117 answers are in `scripts/bank-day7.js` (same helpers as Day 004). Blanchardstown Centre shops are sourced from the centre's
+own store directory, one page per store; the rest from OpenStreetMap, Fingal open data and public listings. Bank is now v5.
+
+**Days nobody wrote no longer close.** `DAYS` in `lib/core.js` holds the hand-written days (1-4, 7); every other day up to
+400 days after launch gets `autoDay(n)` from `lib/day001.js`: seven categories from the whole bank, chosen by a seeded shuffle
+of the day number (identical on every server and reload) and never repeating a category from the day before. Writing a day
+by hand (add it to `WRITTEN_DAYS`) always takes precedence.
+
 ## BLANION Racer (`/racer`)
 
 A low-poly 3D time-trial racer in the spirit of PolyTrack (original code and art, nothing copied). **Art direction:** clean flat-shaded low-poly only, no photo textures, one soft sun with a subtle shadow that follows the car, a coordinated palette per circuit, and its own menu/HUD identity (aubergine, cream, tangerine, mint and coral, Chakra Petch type).
